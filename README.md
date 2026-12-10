@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/316dd2e6-b4a0-42d7-97a1-484231d1be2e" /># PelSure
+# PelSure
 
 <div align="center">
 
