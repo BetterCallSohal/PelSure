@@ -1,4 +1,4 @@
-# PelSure
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/316dd2e6-b4a0-42d7-97a1-484231d1be2e" /># PelSure
 
 <div align="center">
 
@@ -185,6 +185,10 @@ npm run tauri build
 ## 🤝 Contributing
 
 Contributions from developers, actuaries, and insurance brokers are welcome. Review [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSING.md](LICENSING.md) before opening a pull request.
+
+**Contributors & Acknowledgments**
+Lovepreet Singh (https://github.com/BetterCallSohal) — Creator, Architecture & Lead Engineering
+Muskan ([@Muskan-9999](https://github.com/Muskan-9999)) — Database QA, Software Testing & Early Feedback
 
 ---
 
