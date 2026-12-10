@@ -186,9 +186,10 @@ npm run tauri build
 
 Contributions from developers, actuaries, and insurance brokers are welcome. Review [CONTRIBUTING.md](CONTRIBUTING.md) and [LICENSING.md](LICENSING.md) before opening a pull request.
 
-**Contributors & Acknowledgments**
-Lovepreet Singh (https://github.com/BetterCallSohal) — Creator, Architecture & Lead Engineering
-Muskan ([@Muskan-9999](https://github.com/Muskan-9999)) — Database QA, Software Testing & Early Feedback
+### Contributors & Acknowledgments
+
+- **Lovepreet Singh ([@BetterCallSohal](https://github.com/BetterCallSohal))** — Creator, Architecture & Lead Engineering
+- **Muskan ([@Muskan-9999](https://github.com/Muskan-9999))** — Database QA, Software Testing & Early Feedback
 
 ---
 
