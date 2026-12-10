@@ -31,9 +31,14 @@
 
 ## 🎥 Walkthrough & Dashboard
 
-<!-- DRAG AND DROP final-v1.mp4 HERE IN GITHUB WEB EDITOR -->
 
-<!-- DRAG AND DROP YOUR DASHBOARD SCREENSHOT HERE IN GITHUB WEB EDITOR -->
+
+https://github.com/user-attachments/assets/99c35fc5-33cf-4757-8a4c-7807924537ab
+
+
+
+<img width="1919" height="1033" alt="dashboard-preview" src="https://github.com/user-attachments/assets/c851cf5f-a75a-4edc-bcc0-b120d715fb23" />
+
 
 ---
 
