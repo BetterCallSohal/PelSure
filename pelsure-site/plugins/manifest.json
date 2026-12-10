@@ -1,0 +1,40 @@
+{
+  "schema": "pelsure.plugin-manifest.v1",
+  "updatedAt": "2026-10-26T18:50:00Z",
+  "manifestVersion": 3,
+  "plugins": {
+    "4gb_lite": {
+      "editionId": "4gb_lite",
+      "version": "4.3.0",
+      "name": "Tier 1 · Core Lite Document Extractor",
+      "filename": "pelsure-ai-lite-4gb.bplugin",
+      "downloadUrl": "https://pelsure.peltelldesignco.com/plugins/pelsure-ai-lite-4gb.bplugin",
+      "requiredRamGb": 4,
+      "requiresLicense": false,
+      "priceLabel": "Free Forever",
+      "releaseNotes": "Deterministic regex and OCR rule engine for standard digital PDF, Excel, and CSV policy schedules. Upgraded SQLite disk parity and table extraction speed."
+    },
+    "8gb_hybrid": {
+      "editionId": "8gb_hybrid",
+      "version": "4.3.0",
+      "name": "Tier 2 · Standard AI Suite (Beta)",
+      "filename": "pelsure-ai-standard-8gb.bplugin",
+      "downloadUrl": "https://pelsure.peltelldesignco.com/plugins/pelsure-ai-standard-8gb.bplugin",
+      "requiredRamGb": 8,
+      "requiresLicense": true,
+      "priceLabel": "VIP Beta ($0 with code BETA100)",
+      "releaseNotes": "Local LLaMA 3.2 (3B) conversational assistant with physical SQLite KPI synchronization (10,000+ client/policy portfolios), accurate S$/RM multi-currency formatting, Renewals Radar overdue reporting, and NuExtract structured document extraction."
+    },
+    "16gb_pro": {
+      "editionId": "16gb_pro",
+      "version": "4.3.0",
+      "name": "Tier 3 · Pro Vision Suite (Beta)",
+      "filename": "pelsure-ai-pro-vision.bplugin",
+      "downloadUrl": "https://pelsure.peltelldesignco.com/plugins/pelsure-ai-pro-vision.bplugin",
+      "requiredRamGb": 16,
+      "requiresLicense": true,
+      "priceLabel": "VIP Beta ($0 with code BETA100)",
+      "releaseNotes": "Full Qwen2.5-VL Multimodal Vision AI for camera photos, crushed faxes, multi-angle de-skew, cursive handwriting repair, full 10,000+ physical database portfolio analytics, and automated Policy Lifecycle tracking."
+    }
+  }
+}

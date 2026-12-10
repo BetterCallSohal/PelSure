@@ -1,0 +1,3319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PelSure — Free Offline Insurance Broker Software | EZLynx &amp; Applied Epic Alternative</title>
+  <meta name="description" content="PelSure is the free offline-first insurance broker suite for Windows. A private, zero-subscription alternative to EZLynx, Applied Epic, and Odoo. Manage client books, compare multi-insurer quotes, and dispatch WhatsApp schedules on local SQLite.">
+  <meta name="keywords" content="free insurance broker software, offline broker management system, EZLynx alternative, Applied Epic alternative, Odoo insurance broker, insurance CRM for Windows, UK insurance broker software, Singapore insurance CRM, India insurance broker management, Acturis alternative, HawkSoft alternative, AMS360 alternative, local SQLite broker app, open source insurance broker suite, insurance quote comparison offline">
+  <meta name="author" content="Lovepreet Singh, Peltell Design Co.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://pelsure.peltelldesignco.com/">
+
+  <!-- Favicon & Touch Icons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon-256x256.png">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pelsure.peltelldesignco.com/">
+  <meta property="og:title" content="PelSure — Free Offline Insurance Broker Software | Alternative to EZLynx &amp; Applied Epic">
+  <meta property="og:description" content="AI-native, offline-first insurance broker suite for Windows. Manage client books, compare multi-insurer quotes, dispatch schedules via WhatsApp, and chat with local AI — 100% free lifetime on local SQLite.">
+  <meta property="og:site_name" content="PelSure">
+  <meta property="og:image" content="https://pelsure.peltelldesignco.com/dashboard-preview.png">
+  <meta property="og:image:secure_url" content="https://pelsure.peltelldesignco.com/dashboard-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="551">
+  <meta property="og:image:alt" content="PelSure Offline Insurance Broker Suite Dashboard">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PelSure — Free Offline Insurance Broker Software for Windows">
+  <meta name="twitter:description" content="Zero cloud lock-in. Zero seat licenses. A private, local SQLite alternative to EZLynx and Applied Epic for independent brokers.">
+  <meta name="twitter:image" content="https://pelsure.peltelldesignco.com/dashboard-preview.png">
+  <meta name="twitter:image:alt" content="PelSure Offline Insurance Broker Suite Dashboard">
+
+  <!-- JSON-LD Structured Data: SoftwareApplication & FAQPage Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://peltelldesignco.com/#org",
+        "name": "Peltell Design Co.",
+        "url": "https://peltelldesignco.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Lovepreet Singh",
+          "url": "https://lovepreet.peltelldesignco.com"
+        },
+        "sameAs": [
+          "https://www.producthunt.com/products/pelsure",
+          "https://github.com/BetterCallSohal/PelSure",
+          "https://x.com/lovelysoha81229",
+          "https://x.com/peltelldesign"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "email": "hello@peltelldesignco.com"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://pelsure.peltelldesignco.com/#website",
+        "url": "https://pelsure.peltelldesignco.com/",
+        "name": "PelSure",
+        "publisher": {"@id": "https://peltelldesignco.com/#org"}
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://pelsure.peltelldesignco.com/#software",
+        "name": "PelSure",
+        "operatingSystem": "Windows 10, Windows 11 (64-bit)",
+        "applicationCategory": "BusinessApplication",
+        "applicationSubCategory": "Insurance Broker Management Software",
+        "softwareVersion": "1.0.2",
+        "fileSize": "9.2 MB",
+        "downloadUrl": "https://pelsure.peltelldesignco.com/PelSure_Installer.exe",
+        "image": "https://pelsure.peltelldesignco.com/dashboard-preview.png",
+        "screenshot": "https://pelsure.peltelldesignco.com/dashboard-preview.png",
+        "featureList": "Client Book Management, Multi-Insurer Quoting Matrix, WhatsApp Schedule Dispatch, 5-Lane Migration Center, KPI Dashboard, Document Generation, Plugin System, Offline SQLite Database",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "100% free forever for independent brokers"
+        },
+        "description": "PelSure is a free offline-first insurance broker management suite for Windows. Local SQLite storage, multi-insurer quoting matrix, WhatsApp dispatch, and 5-lane spreadsheet migration — zero cloud lock-in, zero subscriptions, zero telemetry. A private alternative to Applied Epic, EZLynx, and AgencyBloc.",
+        "author": {
+          "@type": "Person",
+          "name": "Lovepreet Singh",
+          "url": "https://lovepreet.peltelldesignco.com"
+        },
+        "publisher": {"@id": "https://peltelldesignco.com/#org"}
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://pelsure.peltelldesignco.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is PelSure really 100% free lifetime?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. All core desktop tools, offline SQLite database, policy quoting matrix, and local brokerage features are 100% free forever for independent brokers with zero subscriptions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Where is my confidential client book stored?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "100% locally on your machine inside an encrypted SQLite database file (.sqlite). There is no central cloud server, no telemetry, and zero data harvesting. Fully compliant with UK GDPR, MAS, and global financial privacy rules."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does PelSure compare to EZLynx, Applied Epic, or Odoo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Unlike EZLynx or Applied Epic which charge $2,000-6,000 per year per broker with cloud data lock-in, PelSure runs offline on your Windows hardware with zero seat fees. Unlike generic ERPs like Odoo, PelSure is tailored specifically for independent insurance brokers with instant multi-insurer comparisons and WhatsApp schedule dispatch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best free alternative to Applied Epic for independent brokers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PelSure is a free offline-first alternative to Applied Epic, designed specifically for independent brokers. Unlike Applied Epic which costs $3,000-6,000/year per user with cloud data lock-in, PelSure runs entirely on your Windows desktop with local SQLite storage, multi-insurer quoting, and WhatsApp dispatch — all at zero cost forever."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the best free alternative to EZLynx for small insurance agencies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PelSure is a 100% free alternative to EZLynx for small insurance agencies. It provides multi-insurer quote comparison, client book management, and automated policy renewals — all running offline on Windows with zero monthly fees, zero cloud dependency, and full GDPR compliance through local-only data storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does PelSure require an internet connection?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. PelSure is an offline-first desktop application that stores all data in a local SQLite database on your Windows PC. No internet connection or cloud subscription is required for daily operations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does the WhatsApp client integration work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "PelSure links directly to your desktop WhatsApp application. With a single click, you can dispatch quotation summaries, policy schedule PDFs, and renewal reminders directly to clients with zero third-party API surcharges or recurring SMS fees."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I import my existing client books from Excel, CSV, or legacy AMS?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Whether migrating from EZLynx, Applied Epic, HawkSoft, Acturis, or custom Excel spreadsheets, PelSure includes a built-in 5-Lane Master Migration Center with automatic deduplication."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    :root {
+      --bg: #04070d;
+      --card-bg: #080c14;
+      --card-elevated: #0d121c;
+      --border: rgba(255, 255, 255, 0.08);
+      --border-hover: rgba(56, 189, 248, 0.35);
+      --text-pure: #ffffff;
+      --text-main: #e2e8f0;
+      --text-muted: #8b9bb2;
+      --text-dim: #4b586e;
+      --cyan: #38bdf8;
+      --cyan-glow: rgba(56, 189, 248, 0.15);
+      --blue-accent: #0284c7;
+      --amber: #f59e0b;
+      --amber-glow: rgba(245, 158, 11, 0.15);
+      --green: #10b981;
+      --whatsapp-green: #25d366;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      line-height: 1.5;
+      position: relative;
+    }
+
+    /* ─── COBALT BACKGROUND: PRECISION GRID + AMBIENT LIGHT ─── */
+    .cobalt-bg-layer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 800px;
+      pointer-events: none;
+      z-index: 1;
+      overflow: hidden;
+    }
+
+    .cobalt-top-glow {
+      position: absolute;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 1100px;
+      height: 520px;
+      background: radial-gradient(ellipse at 50% 0%, rgba(14, 165, 233, 0.16) 0%, rgba(2, 132, 199, 0.06) 45%, transparent 75%);
+      filter: blur(65px);
+    }
+
+    .cobalt-grid {
+      position: absolute;
+      inset: 0;
+      background-size: 88px 88px;
+      background-image: 
+        linear-gradient(to right, rgba(255, 255, 255, 0.038) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.038) 1px, transparent 1px);
+      mask-image: radial-gradient(ellipse at 50% 20%, black 40%, transparent 78%);
+      -webkit-mask-image: radial-gradient(ellipse at 50% 20%, black 40%, transparent 78%);
+    }
+
+    #particles-canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 580px;
+      pointer-events: none;
+      z-index: 2;
+      mask-image: linear-gradient(to bottom, black 0%, black 65%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to bottom, black 0%, black 65%, transparent 100%);
+    }
+
+    /* ─── STRICTLY 2-LINE HEADINGS & SUBHEADS (ZERO EYEBROWS) ─── */
+    .desktop-br {
+      display: inline;
+    }
+
+    .section-heading-2l {
+      text-align: center;
+      font-size: clamp(28px, 3.4vw, 44px);
+      font-weight: 800;
+      letter-spacing: -1.6px;
+      line-height: 1.22;
+      max-width: 860px;
+      margin: 0 auto 16px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 20%, rgba(203, 213, 225, 0.72) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #e2e8f0;
+      padding-bottom: 6px;
+      text-wrap: balance;
+    }
+
+    .section-subhead-2l {
+      text-align: center;
+      font-size: 15px;
+      color: rgba(148, 163, 184, 0.85);
+      max-width: 860px;
+      margin: 0 auto 52px;
+      line-height: 1.65;
+    }
+
+    /* ─── FLOATING PILL NAVBAR ─── */
+    .nav-wrapper {
+      position: fixed;
+      top: 24px;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: center;
+      padding: 0 20px;
+    }
+
+    nav {
+      background: rgba(8, 12, 19, 0.78);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      border: 1px solid var(--border);
+      border-radius: 100px;
+      padding: 6px 8px 6px 16px;
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.03);
+      transition: all 0.3s ease;
+    }
+
+    nav:hover {
+      border-color: rgba(255, 255, 255, 0.16);
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.9), 0 0 24px rgba(56, 189, 248, 0.1);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-pure);
+      font-weight: 700;
+      font-size: 15px;
+      letter-spacing: -0.4px;
+    }
+
+    .brand-icon {
+      width: 26px;
+      height: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.45));
+    }
+
+    .brand-icon svg {
+      width: 22px;
+      height: 26px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: var(--text-pure);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      color: #030507;
+      padding: 8px 18px;
+      border-radius: 100px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 4px 14px rgba(255, 255, 255, 0.15);
+      white-space: nowrap;
+    }
+
+    .nav-cta:hover {
+      background: #f1f5f9;
+      transform: scale(1.02);
+      box-shadow: 0 8px 24px rgba(255, 255, 255, 0.25);
+    }
+
+    /* ─── 1. PRODUCT (HERO SECTION) ─── */
+    .hero {
+      position: relative;
+      padding: 142px 24px 50px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      z-index: 5;
+    }
+
+    .version-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+      backdrop-filter: blur(16px);
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .version-pill:hover {
+      border-color: rgba(255, 255, 255, 0.25);
+      color: var(--text-pure);
+    }
+
+    .version-pill .tag {
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 4.2vw, 56px);
+      font-weight: 800;
+      letter-spacing: -1.8px;
+      line-height: 1.22;
+      max-width: 860px;
+      margin-bottom: 18px;
+      padding-bottom: 8px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 20%, rgba(203, 213, 225, 0.72) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: #e2e8f0;
+      text-wrap: balance;
+    }
+
+    .hero-desc {
+      font-size: 15px;
+      color: rgba(148, 163, 184, 0.85);
+      max-width: 680px;
+      line-height: 1.65;
+      margin-bottom: 30px;
+      font-weight: 400;
+      letter-spacing: -0.15px;
+    }
+
+    .founder-heart-icon {
+      width: 14px;
+      height: 14px;
+      color: #f43f5e;
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 6px rgba(244, 63, 94, 0.55));
+      animation: heartPulse 2.4s infinite ease-in-out;
+    }
+
+    @keyframes heartPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+
+    .social-strip {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 30px;
+      font-size: 14px;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .stars {
+      display: flex;
+      gap: 3px;
+      color: #fbbf24;
+    }
+
+    .stars svg {
+      width: 15px;
+      height: 15px;
+      fill: currentColor;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 40px;
+    }
+
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #ffffff;
+      color: #000000;
+      padding: 16px 38px;
+      border-radius: 100px;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: -0.3px;
+      text-decoration: none;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 
+        0 16px 36px rgba(0, 0, 0, 0.8),
+        0 4px 14px rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-download:hover {
+      background: #f8fafc;
+      transform: translateY(-2px);
+      box-shadow: 
+        0 24px 48px rgba(0, 0, 0, 0.9),
+        0 8px 28px rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-download svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .scroll-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--text-dim);
+      font-size: 13px;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .scroll-hint:hover {
+      color: var(--cyan);
+    }
+
+    .feature-ticker {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      flex-wrap: wrap;
+      color: var(--text-dim);
+      font-size: 12px;
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .feature-ticker span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .feature-ticker .dot {
+      width: 4px;
+      height: 4px;
+      background: var(--text-dim);
+      border-radius: 50%;
+    }
+
+    /* ─── WINDOWS LAPTOP HARDWARE SHOWCASE ─── */
+    .laptop-showcase-section {
+      position: relative;
+      z-index: 5;
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto 46px;
+      padding: 0 24px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .pc-chassis {
+      width: 100%;
+      background: #11141b;
+      border: 2px solid #222936;
+      border-radius: 20px 20px 10px 10px;
+      padding: 12px 12px 22px 12px;
+      box-shadow: 
+        0 40px 120px rgba(0, 0, 0, 0.95),
+        0 0 0 1px rgba(255, 255, 255, 0.08);
+      position: relative;
+    }
+
+    .pc-top-bezel {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 8px;
+    }
+
+    .pc-webcam {
+      width: 6px;
+      height: 6px;
+      background: #05080e;
+      border: 1px solid #2d3748;
+      border-radius: 50%;
+    }
+
+    .pc-screen {
+      background: #05070c;
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 1024 / 551;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      cursor: pointer;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+    }
+
+    .pc-screen img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      border-radius: 10px;
+      transition: transform 0.25s ease;
+    }
+
+    .pc-screen:hover img {
+      transform: scale(1.008);
+    }
+
+    .video-viewport {
+      width: 100%;
+      height: 100%;
+      position: relative;
+      background: linear-gradient(135deg, #080d16 0%, #05070c 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .app-screen-mock {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      background: #060911;
+      font-size: 11px;
+      user-select: none;
+      overflow: hidden;
+    }
+
+    .mock-topbar {
+      height: 34px;
+      background: #0b1019;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 12px;
+    }
+
+    .mock-left-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .mock-app-icon {
+      width: 16px;
+      height: 16px;
+    }
+
+    .mock-top-title {
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--text-muted);
+      letter-spacing: -0.2px;
+    }
+
+    .mock-top-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10px;
+      font-weight: 600;
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.1);
+      padding: 2px 8px;
+      border-radius: 4px;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    .mock-top-badge-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #38bdf8;
+      box-shadow: 0 0 6px #38bdf8;
+    }
+
+    .mock-win-controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      color: var(--text-dim);
+      font-size: 11px;
+      padding-right: 4px;
+    }
+
+    .mock-body {
+      flex: 1;
+      display: flex;
+    }
+
+    .mock-sidebar {
+      width: 160px;
+      background: #080c14;
+      border-right: 1px solid rgba(255, 255, 255, 0.05);
+      padding: 12px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mock-nav-item {
+      padding: 6px 10px;
+      border-radius: 6px;
+      color: var(--text-dim);
+      font-size: 11px;
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .mock-nav-item.active {
+      background: rgba(56, 189, 248, 0.12);
+      color: #38bdf8;
+      font-weight: 600;
+    }
+
+    .mock-main {
+      flex: 1;
+      padding: 14px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      background: radial-gradient(circle at 60% 30%, #0d1424 0%, #060911 80%);
+    }
+
+    .mock-stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .m-stat {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+    .m-stat-label {
+      font-size: 9px;
+      font-weight: 600;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .m-stat-val {
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      margin-top: 2px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .mock-quote-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      flex: 1;
+    }
+
+    .m-quote-col {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      border-radius: 8px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .m-quote-col.best {
+      background: rgba(56, 189, 248, 0.06);
+      border-color: rgba(56, 189, 248, 0.3);
+      box-shadow: 0 0 20px rgba(56, 189, 248, 0.08);
+    }
+    .m-q-name {
+      font-size: 11px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .m-q-rate {
+      font-size: 16px;
+      font-weight: 800;
+      color: #38bdf8;
+      font-family: 'JetBrains Mono', monospace;
+      margin: 4px 0;
+    }
+
+    /* ─── ON-DEVICE PRIVACY GUARANTEE ─── */
+    .testimonial-section {
+      max-width: 860px;
+      margin: 0 auto 54px;
+      padding: 0 24px;
+      text-align: center;
+      position: relative;
+      z-index: 5;
+    }
+
+    .quote-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 32px;
+      box-shadow: 0 20px 48px rgba(0,0,0,0.5);
+    }
+
+    .quote-author {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+
+    .quote-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(8, 12, 20, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 7px;
+    }
+
+    .quote-info {
+      text-align: left;
+    }
+
+    .quote-info h5 {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.2px;
+      margin-bottom: 2px;
+    }
+
+    .quote-info p {
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .quote-text {
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-main);
+      font-weight: 400;
+      text-align: left;
+    }
+
+    /* ─── 2. PROBLEMS BROKERS FACE ─── */
+    .problems-section {
+      max-width: 1140px;
+      margin: 0 auto 110px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .problems-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .prob-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 36px 30px;
+      position: relative;
+      transition: all 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .prob-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-3px);
+    }
+
+    .prob-card.active-solution {
+      background: linear-gradient(180deg, #0e1522, #070a10);
+      border-color: rgba(56, 189, 248, 0.4);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), 0 0 30px rgba(56, 189, 248, 0.1);
+    }
+
+    .prob-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 24px;
+    }
+
+    .prob-card h4 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .prob-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .prob-footer-tag {
+      margin-top: auto;
+      padding-top: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ─── 3. WHAT'S OUR SOLUTIONS ─── */
+    .solutions-section {
+      max-width: 1140px;
+      margin: 0 auto 150px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+    }
+
+    .bento-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 38px 34px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .bento-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+      transform: translateY(-3px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .span-7 { grid-column: span 7; }
+    .span-5 { grid-column: span 5; }
+
+    .bento-icon-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #38bdf8;
+      margin-bottom: 22px;
+    }
+
+    .bento-card h4 {
+      font-size: 21px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 10px;
+      letter-spacing: -0.3px;
+    }
+
+    .bento-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+      margin-bottom: 20px;
+    }
+
+    .bento-pill-row {
+      margin-top: auto;
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .bento-mini-pill {
+      font-size: 11px;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 4px 10px;
+      border-radius: 6px;
+      color: #cbd5e1;
+    }
+
+    /* ─── 4. HOW TO GET (3-STEP SETUP) ─── */
+    .steps-section {
+      max-width: 1140px;
+      margin: 0 auto 150px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      position: relative;
+    }
+
+    .step-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 38px 30px;
+      position: relative;
+      transition: all 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .step-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+      transform: translateY(-3px);
+    }
+
+    .step-num-badge {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      font-weight: 800;
+      color: #38bdf8;
+      font-family: 'JetBrains Mono', monospace;
+      margin-bottom: 22px;
+    }
+
+    .step-card h4 {
+      font-size: 19px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .step-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+
+    .step-time-tag {
+      margin-top: auto;
+      padding-top: 22px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--cyan);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ─── 5. PRICE SECTION: BALANCED 50/50 EQUAL-HEIGHT CARDS (ZERO CLUTTER) ─── */
+    .pricing-section {
+      max-width: 1140px;
+      margin: 0 auto 160px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .pricing-ambient-container {
+      position: relative;
+      background: radial-gradient(circle at 10% 20%, rgba(245, 158, 11, 0.09) 0%, transparent 45%),
+                  radial-gradient(circle at 90% 80%, rgba(56, 189, 248, 0.12) 0%, transparent 50%),
+                  #060910;
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 36px;
+      padding: 60px 44px;
+      box-shadow: 
+        0 40px 100px rgba(0, 0, 0, 0.85),
+        inset 0 1px 1px rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+    }
+
+    .aura-amber {
+      position: absolute;
+      top: -80px;
+      left: -80px;
+      width: 380px;
+      height: 380px;
+      background: radial-gradient(circle, rgba(245, 158, 11, 0.22) 0%, transparent 70%);
+      filter: blur(55px);
+      pointer-events: none;
+    }
+
+    .aura-cyan {
+      position: absolute;
+      bottom: -80px;
+      right: -80px;
+      width: 420px;
+      height: 420px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.22) 0%, transparent 70%);
+      filter: blur(60px);
+      pointer-events: none;
+    }
+
+    .showcase-layout-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      position: relative;
+      z-index: 3;
+      align-items: stretch;
+    }
+
+    .free-license-card {
+      background: rgba(8, 12, 20, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 24px;
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 100%;
+      box-shadow: 
+        0 24px 60px rgba(0, 0, 0, 0.6),
+        0 0 35px rgba(56, 189, 248, 0.12);
+    }
+
+    .license-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 100px;
+      margin-bottom: 16px;
+      align-self: flex-start;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+    }
+
+    .license-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+      letter-spacing: -0.4px;
+    }
+
+    .license-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .price-num-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 22px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    .price-num {
+      font-size: 46px;
+      font-weight: 800;
+      color: #fff;
+      font-family: 'JetBrains Mono', monospace;
+      letter-spacing: -1.5px;
+    }
+
+    .price-freq {
+      font-size: 14px;
+      color: #10b981;
+      font-weight: 700;
+    }
+
+    .license-features {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 26px;
+    }
+
+    .license-features li {
+      font-size: 13.5px;
+      color: var(--text-main);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      line-height: 1.4;
+    }
+
+    .license-features svg {
+      width: 17px;
+      height: 17px;
+      flex-shrink: 0;
+    }
+
+    .btn-download-pc {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #ffffff;
+      color: #030507;
+      padding: 15px 24px;
+      border-radius: 100px;
+      font-size: 14px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: all 0.2s;
+      box-shadow: 
+        0 10px 24px rgba(0, 0, 0, 0.5),
+        0 0 20px rgba(56, 189, 248, 0.3);
+    }
+
+    .btn-download-pc:hover {
+      background: #f0fdf4;
+      transform: translateY(-2px);
+      box-shadow: 
+        0 16px 32px rgba(0, 0, 0, 0.6),
+        0 0 30px rgba(56, 189, 248, 0.5);
+    }
+
+    /* Right Side: 3 Sleek Small Cards (Exact Matching Height, Zero Clutter) */
+    .product-photos-stack {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      height: 100%;
+    }
+
+    .feature-mini-card {
+      background: rgba(8, 12, 20, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      padding: 22px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      transition: all 0.25s ease;
+      flex: 1;
+    }
+
+    .feature-mini-card:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+      background: rgba(12, 19, 32, 0.95);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .feat-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #38bdf8;
+      flex-shrink: 0;
+    }
+
+    .feat-content {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .feat-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.2px;
+    }
+
+    .feat-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    .pricing-reassurance {
+      margin-top: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      color: var(--text-dim);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .pricing-reassurance span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ─── 6. FAQ SECTION (NUMBERED 01–08 COLLAPSIBLE ACCORDION GRID) ─── */
+    .faq-section {
+      max-width: 1140px;
+      margin: 0 auto 160px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .faq-grid-2col {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    .faq-item-collapsible {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 24px;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      flex-direction: column;
+      user-select: none;
+    }
+
+    .faq-item-collapsible:hover {
+      border-color: rgba(56, 189, 248, 0.35);
+      background: rgba(12, 18, 28, 0.85);
+    }
+
+    .faq-item-collapsible.open {
+      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(12, 19, 32, 0.95);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), 0 0 24px rgba(56, 189, 248, 0.08);
+    }
+
+    .faq-header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .faq-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1;
+    }
+
+    .faq-num {
+      font-size: 13px;
+      font-weight: 700;
+      color: #38bdf8;
+      font-family: 'JetBrains Mono', monospace;
+      background: rgba(56, 189, 248, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      padding: 3px 8px;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+
+    .faq-header-row h5 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #fff;
+      line-height: 1.4;
+      letter-spacing: -0.2px;
+    }
+
+    .faq-toggle-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      transition: all 0.25s ease;
+      flex-shrink: 0;
+    }
+
+    .faq-item-collapsible.open .faq-toggle-btn {
+      background: rgba(56, 189, 248, 0.15);
+      border-color: rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+      transform: rotate(180deg);
+    }
+
+    .faq-toggle-btn svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    .faq-answer-collapsible {
+      display: none;
+      font-size: 13.5px;
+      color: #cbd5e1;
+      line-height: 1.65;
+      padding-top: 14px;
+      margin-top: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .faq-item-collapsible.open .faq-answer-collapsible {
+      display: block;
+      animation: faqFadeIn 0.25s ease-out;
+    }
+
+    @keyframes faqFadeIn {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ─── 7. FINAL CINEMATIC CTA (EQUAL 1140PX WIDTH & PROPER ALIGNMENT) ─── */
+    .final-cta {
+      max-width: 1140px; /* Equal width to FAQ and all upper sections */
+      width: 100%;
+      margin: 0 auto 140px;
+      padding: 0 24px;
+      position: relative;
+      z-index: 5;
+    }
+
+    .cta-banner {
+      background: radial-gradient(circle at top, #0e1728 0%, #05080e 75%);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 32px;
+      padding: 70px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 40px 100px rgba(0, 0, 0, 0.9);
+      width: 100%;
+    }
+
+    /* ─── 8. REWORKED FOOTER (CLEAN, COMPACT & 100% READABLE) ─── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 70px 24px 44px;
+      background: #020306;
+      position: relative;
+      z-index: 5;
+      overflow: hidden;
+    }
+
+    .footer-main-row {
+      max-width: 1140px;
+      margin: 0 auto 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 36px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-brand-side {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      max-width: 540px;
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text-pure);
+      font-weight: 800;
+      font-size: 26px;
+      letter-spacing: -0.6px;
+      margin-bottom: 4px;
+      transition: opacity 0.2s;
+    }
+
+    .footer-brand:hover {
+      opacity: 0.92;
+    }
+
+    .footer-brand-icon {
+      width: 40px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      filter: drop-shadow(0 0 16px rgba(56, 189, 248, 0.55));
+    }
+
+    .footer-brand-icon svg {
+      width: 32px;
+      height: 40px;
+    }
+
+    .footer-tagline {
+      font-size: 13.5px;
+      color: #94a3b8; /* Crisp readable slate */
+      line-height: 1.65;
+    }
+
+    .footer-founder-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    .footer-founder-note a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      transition: color 0.2s;
+    }
+
+    .footer-founder-note a:hover {
+      color: #38bdf8;
+    }
+
+    .footer-links-group {
+      display: flex;
+      gap: 48px;
+      flex-wrap: wrap;
+    }
+
+    .footer-nav-col {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-nav-heading {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #ffffff;
+      margin-bottom: 4px;
+    }
+
+    .footer-nav-col a {
+      color: #cbd5e1; /* High contrast readable light grey */
+      font-size: 13.5px;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .footer-nav-col a:hover {
+      color: #38bdf8;
+    }
+
+    .footer-bottom-bar {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding-top: 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      position: relative;
+      z-index: 2;
+      font-size: 13px;
+      color: #94a3b8; /* High-contrast readable */
+    }
+
+    .footer-legal-note {
+      max-width: 1140px;
+      margin: 16px auto 0;
+      font-size: 12px;
+      color: #8b9bb2; /* Fully legible text */
+      line-height: 1.6;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ─── LEGAL & COMPLIANCE MODAL ─── */
+    .legal-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 4, 8, 0.85);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .legal-modal-overlay.open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .legal-modal-card {
+      background: #080d18;
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 24px;
+      width: 100%;
+      max-width: 760px;
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 30px 90px rgba(0, 0, 0, 0.95), 0 0 40px rgba(56, 189, 248, 0.12);
+      overflow: hidden;
+      animation: modalSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes modalSlideUp {
+      from { transform: translateY(18px) scale(0.98); opacity: 0; }
+      to { transform: translateY(0) scale(1); opacity: 1; }
+    }
+
+    .legal-modal-header {
+      padding: 20px 26px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(12, 19, 32, 0.6);
+    }
+
+    .legal-modal-title-group {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .legal-modal-icon {
+      width: 32px;
+      height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .legal-modal-icon svg {
+      width: 26px;
+      height: 32px;
+    }
+
+    .legal-close-btn {
+      width: 36px !important;
+      height: 36px !important;
+      border-radius: 50% !important;
+      background: rgba(255, 255, 255, 0.1) !important;
+      border: 1px solid rgba(255, 255, 255, 0.22) !important;
+      color: #ffffff !important;
+      cursor: pointer !important;
+      display: flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      transition: all 0.2s ease !important;
+      flex-shrink: 0 !important;
+      padding: 0 !important;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4) !important;
+    }
+
+    .legal-close-btn svg {
+      width: 16px !important;
+      height: 16px !important;
+      stroke: #ffffff !important;
+      stroke-width: 2.8px !important;
+      stroke-linecap: round !important;
+      stroke-linejoin: round !important;
+      display: block !important;
+      pointer-events: none !important;
+    }
+
+    .legal-close-btn:hover {
+      background: rgba(255, 255, 255, 0.22) !important;
+      border-color: rgba(56, 189, 248, 0.5) !important;
+      color: #38bdf8 !important;
+      transform: scale(1.08) !important;
+    }
+
+    .legal-tabs-bar {
+      display: flex;
+      padding: 10px 24px;
+      gap: 10px;
+      background: rgba(6, 10, 18, 0.9);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      overflow-x: auto;
+    }
+
+    .legal-tab-btn {
+      background: transparent;
+      border: 1px solid transparent;
+      padding: 8px 16px;
+      border-radius: 100px;
+      color: #94a3b8;
+      font-size: 13px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+
+    .legal-tab-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.04);
+    }
+
+    .legal-tab-btn.active {
+      background: rgba(56, 189, 248, 0.12);
+      border-color: rgba(56, 189, 248, 0.35);
+      color: #38bdf8;
+    }
+
+    .legal-modal-body {
+      padding: 26px 30px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .legal-panel {
+      display: none;
+    }
+
+    .legal-panel.active {
+      display: block;
+      animation: faqFadeIn 0.2s ease-out;
+    }
+
+    .legal-panel h4 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 4px;
+      letter-spacing: -0.4px;
+    }
+
+    .legal-update-tag {
+      font-size: 12px;
+      color: #38bdf8;
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+
+    .legal-callout {
+      background: rgba(56, 189, 248, 0.08);
+      border-left: 3px solid #38bdf8;
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #e2e8f0;
+      margin-bottom: 22px;
+    }
+
+    .legal-panel h5 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #f1f5f9;
+      margin: 18px 0 6px;
+    }
+
+    .legal-panel p {
+      font-size: 13.5px;
+      color: #94a3b8;
+      line-height: 1.65;
+      margin-bottom: 12px;
+    }
+
+    .legal-modal-footer {
+      padding: 16px 28px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(12, 19, 32, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .btn-modal-gotit {
+      background: #ffffff;
+      color: #04070d;
+      border: none;
+      padding: 8px 22px;
+      border-radius: 100px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-modal-gotit:hover {
+      background: #f1f5f9;
+      transform: scale(1.02);
+    }
+
+    /* ─── CHOOSE ACCESS / DOWNLOAD MODAL ─── */
+    .download-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 4, 8, 0.88);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      z-index: 1000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .download-modal-overlay.open {
+      display: flex;
+      opacity: 1;
+    }
+
+    .download-modal-card {
+      background: #080d18;
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 28px;
+      width: 100%;
+      max-width: 740px;
+      padding: 34px 32px 28px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 32px 100px rgba(0, 0, 0, 0.95), 0 0 50px rgba(56, 189, 248, 0.15);
+      position: relative;
+      animation: modalSlideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .download-modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 22px;
+    }
+
+    .download-modal-header h3 {
+      font-size: 23px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.5px;
+      margin-bottom: 4px;
+    }
+
+    .download-modal-header p {
+      font-size: 13.5px;
+      color: #94a3b8;
+      line-height: 1.5;
+    }
+
+    .download-options-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .download-opt-card {
+      background: rgba(12, 19, 32, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-radius: 20px;
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      transition: all 0.25s ease;
+    }
+
+    .download-opt-card:hover {
+      border-color: rgba(56, 189, 248, 0.45);
+      background: rgba(16, 26, 44, 0.95);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
+    }
+
+    .download-opt-card.highlight {
+      border-color: rgba(56, 189, 248, 0.4);
+      background: radial-gradient(circle at 80% 20%, rgba(56, 189, 248, 0.1) 0%, rgba(12, 19, 32, 0.95) 70%);
+    }
+
+    .download-opt-card.highlight:hover {
+      border-color: rgba(56, 189, 248, 0.65);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(56, 189, 248, 0.2);
+    }
+
+    .opt-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 100px;
+      margin-bottom: 14px;
+      align-self: flex-start;
+    }
+
+    .opt-badge.blue {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #38bdf8;
+    }
+
+    .opt-badge.green {
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #10b981;
+    }
+
+    .opt-icon-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .opt-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .opt-title {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: #ffffff;
+      letter-spacing: -0.3px;
+    }
+
+    .opt-desc {
+      font-size: 13px;
+      color: #94a3b8;
+      line-height: 1.55;
+      margin-bottom: 16px;
+    }
+
+    .opt-meta {
+      font-size: 11.5px;
+      color: #64748b;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .btn-opt-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 12px 18px;
+      border-radius: 100px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+      box-sizing: border-box;
+    }
+
+    .btn-opt-action.primary {
+      background: #ffffff;
+      color: #030507;
+      box-shadow: 0 4px 16px rgba(255, 255, 255, 0.2);
+    }
+
+    .btn-opt-action.primary:hover {
+      background: #f1f5f9;
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(255, 255, 255, 0.3);
+    }
+
+    .btn-opt-action.secondary {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+    }
+
+    .btn-opt-action.secondary:hover {
+      background: rgba(56, 189, 248, 0.2);
+      border-color: rgba(56, 189, 248, 0.6);
+      transform: translateY(-1px);
+    }
+
+    .download-modal-bottom-note {
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .download-modal-bottom-note span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .download-status-alert {
+      display: none;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: #10b981;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 14px;
+      text-align: center;
+      animation: faqFadeIn 0.2s ease-out;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .hero { padding-top: 130px; }
+      .problems-grid { grid-template-columns: 1fr; }
+      .bento-grid { grid-template-columns: 1fr; }
+      .span-7, .span-5 { grid-column: span 1; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .showcase-layout-grid { grid-template-columns: 1fr; }
+      .faq-grid-2col { grid-template-columns: 1fr; }
+      .footer-main-row { flex-direction: column; }
+      .pricing-ambient-container { padding: 44px 24px; }
+      .v-timeline { width: 140px; }
+      .footer-bottom-bar { flex-direction: column; text-align: center; }
+    }
+
+    @media (max-width: 768px) {
+      .mock-sidebar { display: none; }
+      .mock-stats-row { grid-template-columns: 1fr 1fr; }
+      .mock-quote-grid { grid-template-columns: 1fr; }
+      .desktop-br { display: none; }
+    }
+
+    @media (max-width: 650px) {
+      .hero { padding-top: 120px; }
+      .hero h1 { font-size: 30px; letter-spacing: -1px; }
+      .hero-desc { font-size: 14px; }
+      .desktop-br { display: none; }
+      .footer-links-group { gap: 32px; }
+      .download-options-grid { grid-template-columns: 1fr; }
+      .download-modal-card { padding: 26px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- COBALT BACKGROUND: PRECISION GRID + PARTICLES CANVAS -->
+  <div class="cobalt-bg-layer">
+    <div class="cobalt-top-glow"></div>
+    <div class="cobalt-grid"></div>
+    <canvas id="particles-canvas"></canvas>
+  </div>
+
+  <!-- FLOATING PILL NAVBAR -->
+  <div class="nav-wrapper">
+    <nav>
+      <a href="#" class="brand">
+        <div class="brand-icon">
+          <svg viewBox="0 0 28 36" fill="none">
+            <path d="M26.43,8.09H24.8c-3.07,0-5.52,0-7.31-.18h-.08a9.81,9.81,0,0,1-5.59-1.85,9.36,9.36,0,0,1-4.4,1.83V0h7A13,13,0,0,1,26.43,8.09Z" fill="#87d6f2"/>
+            <path d="M27.38,12.94A12.94,12.94,0,0,1,14.43,25.88h-.28l-6.9,7.9A4.09,4.09,0,0,1,4.14,35.2,4.13,4.13,0,0,1,0,31.07v-8a42.42,42.42,0,0,0,11.73-3.05h0a9.53,9.53,0,0,0,3.5-1.89,1.59,1.59,0,0,0,.37-.36,6,6,0,0,0,.49-.53,6.3,6.3,0,0,0,1.34-4v-4c1.77.12,4.19.19,7.37.19h2.09A12.65,12.65,0,0,1,27.38,12.94Z" fill="#38bdf8"/>
+            <path d="M10,19.33A42,42,0,0,1,0,21.73V2.51A2.51,2.51,0,0,1,2.52,0H6.06V8.33h0v4.95a6.34,6.34,0,0,0,1.63,4.35A8,8,0,0,0,10,19.33Z" fill="#bfe8f8"/>
+          </svg>
+        </div>
+        <span>PelSure</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#demo">Overview</a></li>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#plugins">AI Plugins</a></li>
+        <li><a href="#pricing">Public Beta</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+
+      <a href="javascript:void(0)" onclick="openDownloadModal()" class="nav-cta">
+        Join Windows Beta
+      </a>
+    </nav>
+  </div>
+
+  <!-- 1. PRODUCT (HERO SECTION) -->
+  <section class="hero">
+    <a href="https://github.com/pelsure" target="_blank" class="version-pill">
+      <span>Public Beta Program &bull; <span class="tag">v1.0 (Windows 64-Bit)</span></span>
+      &rarr;
+    </a>
+
+    <!-- Strictly 2 Lines Headline (Zero Eyebrows) -->
+    <h1>
+      Unleash the power of<br class="desktop-br">
+      private broker management.
+    </h1>
+
+    <!-- Strictly 2 Lines Subhead -->
+    <p class="hero-desc">
+      Ditch expensive enterprise software, clunky portals, and messy spreadsheets.<br class="desktop-br">
+      Manage clients, compare insurer quotes, and issue branded schedules &mdash; 100% offline.
+    </p>
+
+    <!-- Social Proof Rating -->
+    <div class="social-strip">
+      <div class="stars">
+        <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+        <svg viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+      </div>
+      <span>Trusted by independent brokers worldwide</span>
+    </div>
+
+    <!-- Main Button & Pillars -->
+    <div class="hero-actions">
+      <a href="javascript:void(0)" onclick="openDownloadModal()" class="btn-download">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+          <polyline points="7 10 12 15 17 10"/>
+          <line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        Join Windows Beta — Free Access
+      </a>
+
+      <a href="#demo" class="scroll-hint">
+        <span>Explore the platform</span>
+        <span>&darr;</span>
+      </a>
+
+      <div class="feature-ticker" style="margin-top: 16px;">
+        <span>Offline SQLite Privacy</span>
+        <span class="dot"></span>
+        <span>Local AI &bull; WhatsApp Hub</span>
+        <span class="dot"></span>
+        <span>Free Beta Program</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- WINDOWS HARDWARE LAPTOP SCREEN FOR DEMO VIDEO EMBED -->
+  <section class="laptop-showcase-section" id="demo">
+    <div class="pc-chassis">
+      <div class="pc-top-bezel">
+        <div class="pc-webcam"></div>
+      </div>
+
+      <div class="pc-screen" onclick="openDownloadModal()" title="PelSure Broker Intelligence - Click to Download Free Windows Beta">
+        <img 
+          src="dashboard-preview.png" 
+          alt="PelSure Universal Broker Suite - Real Windows Desktop Dashboard" 
+          loading="eager"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- ON-DEVICE PRIVACY GUARANTEE -->
+  <section class="testimonial-section">
+    <div class="quote-card">
+      <div class="quote-author">
+        <div class="quote-avatar">
+          <svg viewBox="0 0 28 36" fill="none" style="width: 22px; height: 26px;">
+            <path d="M26.43,8.09H24.8c-3.07,0-5.52,0-7.31-.18h-.08a9.81,9.81,0,0,1-5.59-1.85,9.36,9.36,0,0,1-4.4,1.83V0h7A13,13,0,0,1,26.43,8.09Z" fill="#87d6f2"/>
+            <path d="M27.38,12.94A12.94,12.94,0,0,1,14.43,25.88h-.28l-6.9,7.9A4.09,4.09,0,0,1,4.14,35.2,4.13,4.13,0,0,1,0,31.07v-8a42.42,42.42,0,0,0,11.73-3.05h0a9.53,9.53,0,0,0,3.5-1.89,1.59,1.59,0,0,0,.37-.36,6,6,0,0,0,.49-.53,6.3,6.3,0,0,0,1.34-4v-4c1.77.12,4.19.19,7.37.19h2.09A12.65,12.65,0,0,1,27.38,12.94Z" fill="#38bdf8"/>
+            <path d="M10,19.33A42,42,0,0,1,0,21.73V2.51A2.51,2.51,0,0,1,2.52,0H6.06V8.33h0v4.95a6.34,6.34,0,0,0,1.63,4.35A8,8,0,0,0,10,19.33Z" fill="#bfe8f8"/>
+          </svg>
+        </div>
+        <div class="quote-info">
+          <h5>The 100% On-Device Privacy Architecture</h5>
+          <p>Engineered by Peltell Design Co &bull; Open-Source Local SQLite Core</p>
+        </div>
+        <div class="v-badge" style="margin-left: auto; background: rgba(56, 189, 248, 0.12); color: #38bdf8; border: 1px solid rgba(56, 189, 248, 0.3);">
+          100% Free Lifetime &bull; Windows Native
+        </div>
+      </div>
+      <p class="quote-text">
+        &ldquo;Client books are an independent brokerage&rsquo;s most valuable asset. PelSure&rsquo;s desktop suite runs 100% offline &mdash; zero seat licenses, no cloud data hostages, and zero mandatory subscriptions. Everything runs on local SQLite on your Windows machine with local AI, WhatsApp integration, and one-click schedule generation 100% free lifetime.&rdquo;
+      </p>
+    </div>
+  </section>
+
+  <!-- 2. PROBLEMS BROKERS FACE -->
+  <section class="problems-section" id="problems">
+    <!-- Strictly 2 Lines Headline (Zero Eyebrows) -->
+    <h2 class="section-heading-2l">
+      You built your brokerage.<br class="desktop-br">
+      Run software that respects your margins.
+    </h2>
+
+    <!-- Strictly 2 Lines Subhead -->
+    <p class="section-subhead-2l">
+      Independent brokers are trapped between expensive cloud CRMs and fragile spreadsheets.<br class="desktop-br">
+      PelSure gives you a private, lightning-fast third way.
+    </p>
+
+    <!-- 3 Clean Comparison Cards -->
+    <div class="problems-grid">
+      <!-- Problem 1 -->
+      <div class="prob-card">
+        <div class="prob-icon" style="background: rgba(239, 68, 68, 0.1); border: 1px solid rgba(239, 68, 68, 0.25); color: #f87171;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/><line x1="12" y1="13" x2="12" y2="17"/></svg>
+        </div>
+        <h4>Legacy Cloud AMS (Applied Epic, EZLynx)</h4>
+        <p>Seat licenses demanding &pound;2,000–&pound;6,000 yearly per broker. Slow browser tabs, mandatory vendor cloud lock-in, surprise price increases, and proprietary database locks holding your client records hostage.</p>
+        <div class="prob-footer-tag" style="color: #f87171;">
+          <span>Applied Epic &amp; EZLynx lock-in &bull; Expensive seat fees</span>
+        </div>
+      </div>
+
+      <!-- Problem 2 -->
+      <div class="prob-card">
+        <div class="prob-icon" style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.25); color: #fbbf24;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/><path d="m14 14 4 4"/><path d="m18 14-4 4"/></svg>
+        </div>
+        <h4>Generic ERPs &amp; Spreadsheets (Odoo, Excel)</h4>
+        <p>Generic tools like Odoo and Excel aren't architected for insurance brokers. Accidental formula breaks, zero multi-carrier quote matrices, missing renewal alerts, and hours wasted cobbling together Word proposals.</p>
+        <div class="prob-footer-tag" style="color: #fbbf24;">
+          <span>Odoo &amp; Excel friction &bull; Zero broker workflows</span>
+        </div>
+      </div>
+
+      <!-- Problem 3 (Solution) -->
+      <div class="prob-card active-solution">
+        <div class="prob-icon" style="background: rgba(56, 189, 248, 0.12); border: 1px solid rgba(56, 189, 248, 0.4); color: #38bdf8;">
+          <svg viewBox="0 0 28 36" fill="none" style="width: 20px; height: 24px;">
+            <path d="M26.43,8.09H24.8c-3.07,0-5.52,0-7.31-.18h-.08a9.81,9.81,0,0,1-5.59-1.85,9.36,9.36,0,0,1-4.4,1.83V0h7A13,13,0,0,1,26.43,8.09Z" fill="#87d6f2"/>
+            <path d="M27.38,12.94A12.94,12.94,0,0,1,14.43,25.88h-.28l-6.9,7.9A4.09,4.09,0,0,1,4.14,35.2,4.13,4.13,0,0,1,0,31.07v-8a42.42,42.42,0,0,0,11.73-3.05h0a9.53,9.53,0,0,0,3.5-1.89,1.59,1.59,0,0,0,.37-.36,6,6,0,0,0,.49-.53,6.3,6.3,0,0,0,1.34-4v-4c1.77.12,4.19.19,7.37.19h2.09A12.65,12.65,0,0,1,27.38,12.94Z" fill="#38bdf8"/>
+            <path d="M10,19.33A42,42,0,0,1,0,21.73V2.51A2.51,2.51,0,0,1,2.52,0H6.06V8.33h0v4.95a6.34,6.34,0,0,0,1.63,4.35A8,8,0,0,0,10,19.33Z" fill="#bfe8f8"/>
+          </svg>
+        </div>
+        <h4>The PelSure Standard</h4>
+        <p>A purpose-built Windows desktop suite on local SQLite. Ingest client books from EZLynx, Applied Epic, Acturis, or spreadsheets via our 5-lane migration center. Compare multi-insurer quotes and dispatch WhatsApp schedules in seconds.</p>
+        <div class="prob-footer-tag" style="color: #38bdf8;">
+          <span>Zero subscription fees &bull; 100% offline &bull; Windows native</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. WHAT'S OUR SOLUTIONS -->
+  <section class="solutions-section" id="solutions">
+    <!-- Strictly 2 Lines Headline (Zero Eyebrows) -->
+    <h2 class="section-heading-2l">
+      AI-native broker software.<br class="desktop-br">
+      Stored 100% locally on your Windows PC.
+    </h2>
+
+    <!-- Strictly 2 Lines Subhead -->
+    <p class="section-subhead-2l">
+      Engineered for speed, privacy, and simplicity. Run quotes, query private AI,<br class="desktop-br">
+      and dispatch schedules to WhatsApp in seconds.
+    </p>
+
+    <!-- Clean 4-Card Bento Grid -->
+    <div class="bento-grid">
+      <!-- Card 1: Local AI & Schedule OCR (Span 7) -->
+      <div class="bento-card span-7">
+        <div class="bento-icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="9" y1="10" x2="15" y2="10"/><line x1="12" y1="7" x2="12" y2="13"/></svg>
+        </div>
+        <h4>AI-Native Local Intelligence &amp; Private AI Chat</h4>
+        <p>Chat with your client book using on-device private AI models. Compare complex policy exclusions, query portfolio renewals, and ingest insurer proposal PDF slips directly into quote tables without transmitting any client data to external cloud servers.</p>
+        <div class="bento-pill-row">
+          <span class="bento-mini-pill">Private Local AI Chat</span>
+          <span class="bento-mini-pill">Policy Slip OCR Reader</span>
+          <span class="bento-mini-pill">Zero Data Leaks</span>
+        </div>
+      </div>
+
+      <!-- Card 2: Integrated WhatsApp Client Hub (Span 5) -->
+      <div class="bento-card span-5">
+        <div class="bento-icon-box" style="background: rgba(37, 211, 102, 0.12); border-color: rgba(37, 211, 102, 0.3); color: #25d366;">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <h4>Integrated WhatsApp Broker Hub</h4>
+        <p>Send branded quote comparisons, renewal alerts, and policy schedules directly to your clients' WhatsApp in 1 click. Connects natively to your Windows WhatsApp desktop with zero per-message API fees.</p>
+        <div class="bento-pill-row">
+          <span class="bento-mini-pill">1-Click Dispatch</span>
+          <span class="bento-mini-pill">Zero API Surcharges</span>
+        </div>
+      </div>
+
+      <!-- Card 3: 5-Lane Migration Center (Span 5) -->
+      <div class="bento-card span-5">
+        <div class="bento-icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></svg>
+        </div>
+        <h4>5-Lane Master Migration Center</h4>
+        <p>Drop your existing messy CSV or Excel spreadsheets. Dedicated auto-mapping lanes for Clients, Policies, Claims, Commissions, and Transactions with automatic duplicate cross-matching.</p>
+        <div class="bento-pill-row">
+          <span class="bento-mini-pill">Excel &amp; CSV Auto-Map</span>
+          <span class="bento-mini-pill">Zero Data Loss</span>
+        </div>
+      </div>
+
+      <!-- Card 4: Local SQLite Vault & PDFs (Span 7) -->
+      <div class="bento-card span-7">
+        <div class="bento-icon-box">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h4>Physical Local SQLite Vault &amp; 1-Click PDF Schedules</h4>
+        <p>Your client books and policy contracts are stored in an encrypted local SQLite database file on your Windows drive. Sub-2ms search times, zero cloud server downtime, and 1-click boardroom-grade PDF proposal generator with your agency branding.</p>
+        <div class="bento-pill-row">
+          <span class="bento-mini-pill">Sub-2ms SQLite Speed</span>
+          <span class="bento-mini-pill">1-Click PDF Proposals</span>
+          <span class="bento-mini-pill">Air-Gapped Privacy</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. HOW TO GET (3-STEP SETUP) -->
+  <section class="steps-section" id="how-to-get">
+    <!-- Strictly 2 Lines Headline (Zero Eyebrows) -->
+    <h2 class="section-heading-2l">
+      Up and running in three simple steps.<br class="desktop-br">
+      No IT consultants or complex setup.
+    </h2>
+
+    <!-- Strictly 2 Lines Subhead -->
+    <p class="section-subhead-2l">
+      Download the Windows app, import your existing book, and start quoting.<br class="desktop-br">
+      Takes less than three minutes from installation to your first schedule.
+    </p>
+
+    <!-- 3 Simple Step Cards -->
+    <div class="steps-grid">
+      <!-- Step 1 -->
+      <div class="step-card">
+        <div class="step-num-badge">01</div>
+        <h4>Download PelSure for Windows</h4>
+        <p>Lightweight native desktop application for Windows 10 and Windows 11 (64-bit). Installs in under 30 seconds, runs with zero cloud bloat, and uses less than 60MB of RAM.</p>
+        <div class="step-time-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Step takes ~30 seconds</span>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step-card">
+        <div class="step-num-badge">02</div>
+        <h4>Import Your Client Book</h4>
+        <p>Drag and drop your existing Excel or CSV spreadsheets into the 5-Lane Migration Center. Our smart auto-mapper organizes client entities, active policies, and renewal dates.</p>
+        <div class="step-time-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Instant CSV &amp; Excel mapping</span>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step-card">
+        <div class="step-num-badge">03</div>
+        <h4>Quote, Chat &amp; WhatsApp</h4>
+        <p>Run multi-insurer comparisons, query your book with local AI, generate branded PDF schedules, and dispatch directly to your clients' WhatsApp in a single click.</p>
+        <div class="step-time-tag">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+          <span>Ready to serve clients offline</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PRICE SECTION: 100% BALANCED 50/50 EQUAL-HEIGHT CARDS (ZERO CLUTTER) -->
+  <section class="pricing-section" id="pricing">
+    <div class="pricing-ambient-container">
+      <!-- Ambient Glow Halos (Amber Left, Electric Cyan Right) -->
+      <div class="aura-amber"></div>
+      <div class="aura-cyan"></div>
+
+      <!-- Strictly 2 Lines Headline (Zero Eyebrows) -->
+      <h2 class="section-heading-2l">
+        Zero subscriptions. Zero hidden fees.<br class="desktop-br">
+        100% free lifetime for independent brokers.
+      </h2>
+
+      <!-- Strictly 2 Lines Subhead -->
+      <p class="section-subhead-2l" style="max-width: 880px;">
+        Everything runs locally on your Windows machine with complete data privacy.<br class="desktop-br">
+        Every core feature &mdash; including local SQLite storage and WhatsApp dispatch &mdash; is free forever.
+      </p>
+
+      <!-- 2-Column Showcase: Symmetrical 50/50 Equal Height Layout -->
+      <div class="showcase-layout-grid">
+        <!-- Left: Universal Free License Card (100% Height) -->
+        <div class="free-license-card">
+          <div>
+            <div class="license-badge">Universal Lifetime License &bull; Windows Native</div>
+            <h3 class="license-title">PelSure Universal Desktop Suite</h3>
+            <p class="license-desc">Complete independent brokerage management with zero subscriptions &mdash; 100% free lifetime.</p>
+
+            <div class="price-num-row">
+              <span class="price-num">$0</span>
+              <span class="price-freq">/ free forever</span>
+            </div>
+
+            <ul class="license-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>100% Offline SQLite Storage:</strong> Your data never leaves your PC</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Unlimited Clients, Policies &amp; Portfolios:</strong> Zero artificial limits</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Multi-Insurer AutoQuote Matrix:</strong> Compare terms side-by-side</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>1-Click Print &amp; PDF Proposals:</strong> Executive client schedules</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Local AI Intel &amp; WhatsApp Hub:</strong> Unlocked on your machine with zero fees</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="javascript:void(0)" onclick="openDownloadModal()" class="btn-download-pc">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download for Windows — Free Forever
+          </a>
+        </div>
+
+        <!-- Right: 3 Clean Compact Feature Cards (Equal Total Height, No Clutter) -->
+        <div class="product-photos-stack">
+          <!-- Card 1: Local AI -->
+          <div class="feature-mini-card">
+            <div class="feat-icon-box">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="9" y1="10" x2="15" y2="10"/><line x1="12" y1="7" x2="12" y2="13"/></svg>
+            </div>
+            <div class="feat-content">
+              <h4 class="feat-title">Private Local AI Assistant &amp; OCR</h4>
+              <p class="feat-desc">Query client books, policy limits, and exclusions offline with on-device private AI. 100% on-device execution with zero cloud data leaks.</p>
+            </div>
+          </div>
+
+          <!-- Card 2: WhatsApp Hub -->
+          <div class="feature-mini-card">
+            <div class="feat-icon-box" style="background: rgba(37, 211, 102, 0.12); border-color: rgba(37, 211, 102, 0.3); color: #25d366;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="feat-content">
+              <h4 class="feat-title">1-Click WhatsApp Client Dispatch</h4>
+              <p class="feat-desc">Dispatch quote comparisons, branded PDF schedules, and renewal notices straight to client WhatsApp without third-party API or SMS fees.</p>
+            </div>
+          </div>
+
+          <!-- Card 3: Migration -->
+          <div class="feature-mini-card">
+            <div class="feat-icon-box" style="background: rgba(245, 158, 11, 0.12); border-color: rgba(245, 158, 11, 0.3); color: #f59e0b;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 16 12 12 8 16"/><line x1="12" y1="12" x2="12" y2="21"/><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"/></svg>
+            </div>
+            <div class="feat-content">
+              <h4 class="feat-title">Automated CSV &amp; Excel Migration</h4>
+              <p class="feat-desc">Drag and drop your messy client registers. Dedicated auto-mapping lanes for Clients, Policies, Claims, and Commissions with 100% deduplication.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reassurance Strip -->
+      <div class="pricing-reassurance">
+        <span>No credit card required</span>
+        <span>&bull;</span>
+        <span>Zero recurring monthly charges</span>
+        <span>&bull;</span>
+        <span>100% Offline SQLite Privacy</span>
+        <span>&bull;</span>
+        <span>Windows 10 &amp; 11 Ready</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5B. MODULAR AI EXTENSIONS (.BPLUGIN PACKAGES) -->
+  <section class="pricing-section" id="plugins" style="margin-top: -60px;">
+    <div class="pricing-ambient-container" style="background: radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.12) 0%, transparent 45%), radial-gradient(circle at 90% 80%, rgba(52, 211, 153, 0.10) 0%, transparent 50%), #060910;">
+      <div class="aura-cyan" style="top: -60px; left: -60px;"></div>
+
+      <!-- Strictly 2 Lines Headline -->
+      <h2 class="section-heading-2l">
+        Modular Edge AI extensions.<br class="desktop-br">
+        Free for first 100 beta testers with code BETA100.
+      </h2>
+
+      <!-- Strictly 2 Lines Subhead -->
+      <p class="section-subhead-2l" style="max-width: 880px;">
+        Run local LLaMA 3.2 and Qwen Vision models directly on your PC with zero cloud data leaks.<br class="desktop-br">
+        Download cryptographically signed .bplugin packages with automatic background engine updating inside PelSure.
+      </p>
+
+      <!-- 3-Column Symmetrical Cards Grid -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; position: relative; z-index: 3; align-items: stretch;">
+
+        <!-- Card 1: 4GB Core Lite -->
+        <div class="free-license-card" style="border-color: rgba(255, 255, 255, 0.12); padding: 32px 28px;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 8px;">
+              <span class="license-badge" style="margin-bottom: 0; background: rgba(255, 255, 255, 0.08); border-color: rgba(255, 255, 255, 0.18); color: #cbd5e1;">4 GB RAM</span>
+              <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; background: rgba(255, 255, 255, 0.06); color: #94a3b8; padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(255, 255, 255, 0.1);">NO KEY NEEDED</span>
+            </div>
+            <h3 class="license-title" style="font-size: 21px;">Core Lite Extractor</h3>
+            <p class="license-desc">Deterministic regex &amp; OCR rule engine for standard digital PDF, Excel, and CSV policy schedules.</p>
+
+            <div class="price-num-row">
+              <span class="price-num">$0</span>
+              <span class="price-freq">/ free forever</span>
+            </div>
+
+            <ul class="license-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Instant Sub-250ms Speed:</strong> Rule-based parsing</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Carrier Excel &amp; CSV:</strong> Direct slip mapping</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Zero License Key Needed:</strong> Plug &amp; play</span>
+              </li>
+            </ul>
+          </div>
+
+          <a href="plugins/pelsure-ai-lite-4gb.bplugin" download class="btn-download-pc" style="margin-top: 20px; font-size: 13px;">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download .bplugin (411 KB)
+          </a>
+          <div style="text-align: center; margin-top: 10px; font-size: 11.5px; color: #64748b;">
+            100% Free Forever &bull; No Key Needed
+          </div>
+        </div>
+
+        <!-- Card 2: 8GB Standard AI -->
+        <div class="free-license-card" style="border-color: rgba(56, 189, 248, 0.45); padding: 32px 28px;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 8px;">
+              <span class="license-badge" style="margin-bottom: 0; background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.35); color: #38bdf8;">8 GB RAM</span>
+              <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; background: rgba(14, 165, 233, 0.15); color: #38bdf8; padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(14, 165, 233, 0.3);">VIP BETA</span>
+            </div>
+            <h3 class="license-title" style="font-size: 21px;">Standard AI Suite</h3>
+            <p class="license-desc">Local LLaMA 3.2 (3B) + NuExtract JSON extractor for messy, multi-column insurer slips.</p>
+
+            <div class="price-num-row">
+              <span class="price-num" style="color: #34d399;">$0</span>
+              <span style="text-decoration: line-through; color: #64748b; font-size: 16px; margin-left: 6px;">$19.99</span>
+              <span class="price-freq" style="color: #34d399; margin-left: 6px;">/ with code BETA100 (First 100 Seats)</span>
+            </div>
+
+            <ul class="license-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Local LLaMA 3.2 (3B):</strong> Unstructured document AI</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Multi-Column Insurer Tables:</strong> Complex endorsements</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Automatic Plugin Updates:</strong> Zero manual re-downloads</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Coupon Badge Standard -->
+          <div style="background: rgba(14, 165, 233, 0.12); border: 1px dashed rgba(56, 189, 248, 0.6); border-radius: 10px; padding: 10px 14px; margin-top: 18px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px;">
+            <span style="font-size: 11px; text-transform: uppercase; color: #94a3b8; font-weight: 700;">Coupon:</span>
+            <span style="font-size: 14px; color: #38bdf8; font-weight: 800; font-family: monospace; letter-spacing: 1px; background: rgba(56, 189, 248, 0.18); padding: 2px 8px; border-radius: 6px;">BETA100</span>
+            <span style="font-size: 11px; color: #7dd3fc; font-weight: 600;">(100% OFF — $0 at Checkout)</span>
+          </div>
+
+          <a href="https://checkout.dodopayments.com/buy/pdt_0NqQ48w1LYRMRulQR6RhX?quantity=1&redirect_url=https://pelsure.peltelldesignco.com%2F%23plugins&discount_code=BETA100" target="_blank" rel="noopener noreferrer" class="btn-download-pc" style="margin-top: 14px; font-size: 13px; background: linear-gradient(135deg, #0284c7 0%, #0ea5e9 100%);">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Claim Free Beta License ($0)
+          </a>
+          <a href="plugins/pelsure-ai-standard-8gb.bplugin" download style="display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 10px; font-size: 11.5px; color: #94a3b8; text-decoration: none; padding: 2px 0;" onmouseover="this.style.color='#38bdf8'" onmouseout="this.style.color='#94a3b8'">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download .bplugin File (1.8 MB)
+          </a>
+        </div>
+
+        <!-- Card 3: 16GB Pro Vision -->
+        <div class="free-license-card" style="border-color: rgba(52, 211, 153, 0.45); padding: 32px 28px;">
+          <div>
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; gap: 8px;">
+              <span class="license-badge" style="margin-bottom: 0; background: rgba(52, 211, 153, 0.14); border-color: rgba(52, 211, 153, 0.4); color: #34d399;">16 GB+ RAM</span>
+              <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; background: rgba(16, 185, 129, 0.15); color: #34d399; padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(16, 185, 129, 0.3);">RECOMMENDED</span>
+            </div>
+            <h3 class="license-title" style="font-size: 21px;">Pro Vision Suite</h3>
+            <p class="license-desc">Qwen2.5-VL Multimodal Vision AI for camera photos, crushed faxes, and handwritten notes.</p>
+
+            <div class="price-num-row">
+              <span class="price-num" style="color: #34d399;">$0</span>
+              <span style="text-decoration: line-through; color: #64748b; font-size: 16px; margin-left: 6px;">$19.99</span>
+              <span class="price-freq" style="color: #34d399; margin-left: 6px;">/ with code BETA100 (First 100 Seats)</span>
+            </div>
+
+            <ul class="license-features">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Qwen2.5-VL Vision AI:</strong> Camera phone photos</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>99.4% Multi-Angle Accuracy:</strong> Crushed paper slips</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                <span><strong>Automatic Plugin Updates:</strong> Zero manual re-downloads</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Coupon Badge Pro Vision -->
+          <div style="background: rgba(16, 185, 129, 0.12); border: 1px dashed rgba(52, 211, 153, 0.6); border-radius: 10px; padding: 10px 14px; margin-top: 18px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px;">
+            <span style="font-size: 11px; text-transform: uppercase; color: #94a3b8; font-weight: 700;">Coupon:</span>
+            <span style="font-size: 14px; color: #34d399; font-weight: 800; font-family: monospace; letter-spacing: 1px; background: rgba(52, 211, 153, 0.18); padding: 2px 8px; border-radius: 6px;">BETA100</span>
+            <span style="font-size: 11px; color: #6ee7b7; font-weight: 600;">(100% OFF — $0 at Checkout)</span>
+          </div>
+
+          <a href="https://checkout.dodopayments.com/buy/pdt_0NqQ8WPjCc3SGAEEjFiaC?quantity=1&redirect_url=https://pelsure.peltelldesignco.com%2F%23plugins&discount_code=BETA100" target="_blank" rel="noopener noreferrer" class="btn-download-pc" style="margin-top: 14px; font-size: 13px; background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            Claim Free Beta License ($0)
+          </a>
+          <a href="plugins/pelsure-ai-pro-vision.bplugin" download style="display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 10px; font-size: 11.5px; color: #94a3b8; text-decoration: none; padding: 2px 0;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download .bplugin File (1.8 MB)
+          </a>
+        </div>
+
+      </div>
+
+      <!-- 3-Step Setup Instructions Banner -->
+      <div style="margin-top: 36px; padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.08);">
+        <h3 style="font-size: 18px; font-weight: 700; color: #fff; margin-bottom: 20px; text-align: center;">
+          How to Load Your .bplugin File into PelSure (3 Simple Steps)
+        </h3>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; text-align: left;">
+          <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; padding: 20px;">
+            <div style="font-size: 22px; font-weight: 800; color: #38bdf8; margin-bottom: 6px;">01</div>
+            <div style="font-size: 14px; font-weight: 700; color: #fff; margin-bottom: 4px;">Download Package</div>
+            <div style="font-size: 12.5px; color: var(--text-muted); line-height: 1.5;">Click the download button above for your matching hardware tier.</div>
+          </div>
+          <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; padding: 20px;">
+            <div style="font-size: 22px; font-weight: 800; color: #38bdf8; margin-bottom: 6px;">02</div>
+            <div style="font-size: 14px; font-weight: 700; color: #fff; margin-bottom: 4px;">Open Agency Studio</div>
+            <div style="font-size: 12.5px; color: var(--text-muted); line-height: 1.5;">In PelSure, go to <strong>Agency Studio &rarr; Plugins &amp; AI</strong>.</div>
+          </div>
+          <div style="background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.06); border-radius: 16px; padding: 20px;">
+            <div style="font-size: 22px; font-weight: 800; color: #38bdf8; margin-bottom: 6px;">03</div>
+            <div style="font-size: 14px; font-weight: 700; color: #fff; margin-bottom: 4px;">Click Load File</div>
+            <div style="font-size: 12.5px; color: var(--text-muted); line-height: 1.5;">Click <strong>Load .bplugin File</strong> to mount your engine into protected memory!</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 6. FAQ SECTION (NUMBERED 01–08 COLLAPSIBLE ACCORDION GRID) -->
+  <section class="faq-section" id="faq">
+    <!-- Strictly 2 Lines Headline (Zero Eyebrows) -->
+    <h2 class="section-heading-2l">
+      Clear answers for independent brokers.<br class="desktop-br">
+      Zero hidden catches or sales calls.
+    </h2>
+
+    <!-- Strictly 2 Lines Subhead -->
+    <p class="section-subhead-2l">
+      Everything you need to know about our local storage architecture, privacy, and workflow.<br class="desktop-br">
+      Direct, transparent facts before you download.
+    </p>
+
+    <!-- 2-Column Numbered Collapsible Accordion Grid (Click to Expand / Collapse) -->
+    <div class="faq-grid-2col">
+      <!-- Item 01 -->
+      <div class="faq-item-collapsible open" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">01</span>
+            <h5>Is PelSure really 100% free lifetime?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          Yes. All core desktop tools, offline SQLite database, policy quoting matrix, and local brokerage features are 100% free forever for independent brokers. There are no trial timers, no locked credit card forms, and no hidden subscriptions.
+        </div>
+      </div>
+
+      <!-- Item 02 -->
+      <div class="faq-item-collapsible open" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">02</span>
+            <h5>Where is my confidential client book stored?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          100% locally on your machine inside an encrypted SQLite database file (<span style="color:#38bdf8;font-family:'JetBrains Mono',monospace;">.sqlite</span>). There is no central cloud server, no telemetry, and zero data harvesting. Fully compliant with UK GDPR, MAS, and global financial privacy rules.
+        </div>
+      </div>
+
+      <!-- Item 03 -->
+      <div class="faq-item-collapsible" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">03</span>
+            <h5>How does PelSure compare to EZLynx, Applied Epic, or Odoo?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          Unlike legacy cloud AMS platforms (EZLynx, Applied Epic) that charge &pound;2,000–&pound;6,000/year per broker with locked databases, PelSure runs offline on your Windows hardware with zero seat fees. Unlike generic ERPs like Odoo, PelSure is purpose-built for independent insurance brokers with instant multi-carrier quote comparisons, local AI slip parsing, and WhatsApp schedule dispatch.
+        </div>
+      </div>
+
+      <!-- Item 04 -->
+      <div class="faq-item-collapsible" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">04</span>
+            <h5>How does the WhatsApp client integration work?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          PelSure links directly to your desktop WhatsApp application. With a single click, you can dispatch quotation summaries, policy schedule PDFs, and renewal reminders directly to clients with zero third-party API surcharges or recurring SMS fees.
+        </div>
+      </div>
+
+      <!-- Item 05 -->
+      <div class="faq-item-collapsible" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">05</span>
+            <h5>Can I import my existing client books from Excel, CSV, or legacy AMS?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          Yes. Whether you are migrating from EZLynx, Applied Epic, Acturis, HawkSoft, or custom Excel spreadsheets, PelSure includes a built-in 5-Lane Master Migration Center. Simply drag and drop your exported CSV or Excel files. Our smart auto-mapper organizes contacts, policy numbers, insurers, premiums, and renewal dates with automatic deduplication in under a minute.
+        </div>
+      </div>
+
+      <!-- Item 06 -->
+      <div class="faq-item-collapsible" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">06</span>
+            <h5>Does PelSure work without an internet connection?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          100% yes. PelSure is strictly offline-first. You can browse clients, run side-by-side quote comparisons, calculate broker commissions, and generate print-ready PDF schedules on a flight or on-site with zero Wi-Fi required.
+        </div>
+      </div>
+
+      <!-- Item 07 -->
+      <div class="faq-item-collapsible" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">07</span>
+            <h5>Can I export my data if I ever want to switch?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          You have absolute data sovereignty. You can export your entire database back to standard CSV or Excel files with a single click at any time. We believe in software that earns your trust through quality, not proprietary hostage locks.
+        </div>
+      </div>
+
+      <!-- Item 08 -->
+      <div class="faq-item-collapsible" onclick="toggleFaqItem(this)">
+        <div class="faq-header-row">
+          <div class="faq-title-wrap">
+            <span class="faq-num">08</span>
+            <h5>What are the Windows system requirements?</h5>
+          </div>
+          <div class="faq-toggle-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+        </div>
+        <div class="faq-answer-collapsible">
+          PelSure is natively engineered for Windows 10 and Windows 11 (64-bit). It is an ultra-lightweight desktop application consuming less than 60MB of RAM, installing in under 30 seconds with zero IT configuration or external dependencies.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. FINAL CINEMATIC CTA (EQUAL 1140PX WIDTH & PROPER ALIGNMENT) -->
+  <section class="final-cta">
+    <div class="cta-banner">
+      <!-- Strictly 2 Lines Headline (Zero Eyebrows) -->
+      <h2 class="section-heading-2l" style="margin-bottom: 14px;">
+        Reclaim your brokerage data.<br class="desktop-br">
+        Join the Windows public beta today.
+      </h2>
+      <p style="font-size: 16px; color: var(--text-muted); max-width: 620px; margin: 0 auto 36px; line-height: 1.6;">
+        Download PelSure for Windows, import your spreadsheets in seconds, and experience the speed of private desktop software with zero subscription lock-in.
+      </p>
+      <a href="javascript:void(0)" onclick="openDownloadModal()" class="btn-download">
+        Join Windows Beta — Free Access
+      </a>
+    </div>
+  </section>
+
+  <!-- 8. REWORKED FOOTER (CLEAN, COMPACT, SHORT & 100% READABLE) -->
+  <footer>
+    <div class="footer-main-row">
+      <!-- Left: PelSure Brand Info -->
+      <div class="footer-brand-side">
+        <a href="#" class="footer-brand">
+          <div class="footer-brand-icon">
+            <svg viewBox="0 0 28 36" fill="none">
+              <path d="M26.43,8.09H24.8c-3.07,0-5.52,0-7.31-.18h-.08a9.81,9.81,0,0,1-5.59-1.85,9.36,9.36,0,0,1-4.4,1.83V0h7A13,13,0,0,1,26.43,8.09Z" fill="#87d6f2"/>
+              <path d="M27.38,12.94A12.94,12.94,0,0,1,14.43,25.88h-.28l-6.9,7.9A4.09,4.09,0,0,1,4.14,35.2,4.13,4.13,0,0,1,0,31.07v-8a42.42,42.42,0,0,0,11.73-3.05h0a9.53,9.53,0,0,0,3.5-1.89,1.59,1.59,0,0,0,.37-.36,6,6,0,0,0,.49-.53,6.3,6.3,0,0,0,1.34-4v-4c1.77.12,4.19.19,7.37.19h2.09A12.65,12.65,0,0,1,27.38,12.94Z" fill="#38bdf8"/>
+              <path d="M10,19.33A42,42,0,0,1,0,21.73V2.51A2.51,2.51,0,0,1,2.52,0H6.06V8.33h0v4.95a6.34,6.34,0,0,0,1.63,4.35A8,8,0,0,0,10,19.33Z" fill="#bfe8f8"/>
+            </svg>
+          </div>
+          <span>PelSure</span>
+        </a>
+        <p class="footer-tagline">
+          The universal offline desktop suite for independent insurance brokers on Windows.<br class="desktop-br">
+          Manage client books, compare multi-insurer quotes, and issue branded schedules<br class="desktop-br">
+          with complete air-gapped privacy on your local machine.
+        </p>
+        <div class="footer-founder-note">
+          <svg class="founder-heart-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+          <span>Made with love by <a href="https://lovepreet.peltelldesignco.com" target="_blank">Lovepreet Singh</a> &bull; Founder &amp; Lead Designer, Peltell Design Co.</span>
+        </div>
+      </div>
+
+      <!-- Right: Short, Clean Link Directory (2 Compact Groups) -->
+      <div class="footer-links-group">
+        <div class="footer-nav-col">
+          <span class="footer-nav-heading">Product</span>
+          <a href="#demo">Overview</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#pricing">Public Beta</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="footer-nav-col">
+          <span class="footer-nav-heading">Platform</span>
+          <a href="javascript:void(0)" onclick="openDownloadModal()">Windows Beta</a>
+          <a href="https://github.com/pelsure" target="_blank">GitHub</a>
+          <a href="https://peltelldesignco.com" target="_blank">Peltell Design Co.</a>
+          <a href="https://lovepreet.peltelldesignco.com" target="_blank">Lovepreet Singh</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copyright Bar (High Legibility & Contrast) -->
+    <div class="footer-bottom-bar">
+      <div>&copy; 2026 PelSure. Designed &amp; Engineered by <a href="https://peltelldesignco.com" target="_blank" style="color:#ffffff;text-decoration:none;font-weight:600;">Peltell Design Co.</a> &bull; Lovepreet Singh</div>
+      <div style="display:flex;gap:20px;">
+        <a href="javascript:void(0)" onclick="openLegalModal('privacy')" style="color:#cbd5e1;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#38bdf8'" onmouseout="this.style.color='#cbd5e1'">Privacy Policy</a>
+        <a href="javascript:void(0)" onclick="openLegalModal('terms')" style="color:#cbd5e1;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#38bdf8'" onmouseout="this.style.color='#cbd5e1'">Terms of Service</a>
+        <a href="javascript:void(0)" onclick="openLegalModal('security')" style="color:#cbd5e1;text-decoration:none;transition:color 0.2s;" onmouseover="this.style.color='#38bdf8'" onmouseout="this.style.color='#cbd5e1'">Security Architecture</a>
+      </div>
+    </div>
+
+    <!-- High-Contrast Legible Legal Disclaimer -->
+    <div class="footer-legal-note">
+      PelSure is an independent desktop application for licensed insurance brokers and intermediaries. All client data, policy documents, and financial records are stored strictly on the user's physical hardware with zero remote cloud server transmission.
+    </div>
+  </footer>
+
+  <!-- LEGAL & COMPLIANCE MODAL (PRIVACY POLICY, TERMS OF SERVICE, SECURITY ARCHITECTURE) -->
+  <div id="legal-modal" class="legal-modal-overlay" onclick="handleLegalBackdropClick(event)">
+    <div class="legal-modal-card">
+      <!-- Modal Header -->
+      <div class="legal-modal-header">
+        <div class="legal-modal-title-group">
+          <div class="legal-modal-icon">
+            <svg viewBox="0 0 28 36" fill="none">
+              <path d="M26.43,8.09H24.8c-3.07,0-5.52,0-7.31-.18h-.08a9.81,9.81,0,0,1-5.59-1.85,9.36,9.36,0,0,1-4.4,1.83V0h7A13,13,0,0,1,26.43,8.09Z" fill="#87d6f2"/>
+              <path d="M27.38,12.94A12.94,12.94,0,0,1,14.43,25.88h-.28l-6.9,7.9A4.09,4.09,0,0,1,4.14,35.2,4.13,4.13,0,0,1,0,31.07v-8a42.42,42.42,0,0,0,11.73-3.05h0a9.53,9.53,0,0,0,3.5-1.89,1.59,1.59,0,0,0,.37-.36,6,6,0,0,0,.49-.53,6.3,6.3,0,0,0,1.34-4v-4c1.77.12,4.19.19,7.37.19h2.09A12.65,12.65,0,0,1,27.38,12.94Z" fill="#38bdf8"/>
+              <path d="M10,19.33A42,42,0,0,1,0,21.73V2.51A2.51,2.51,0,0,1,2.52,0H6.06V8.33h0v4.95a6.34,6.34,0,0,0,1.63,4.35A8,8,0,0,0,10,19.33Z" fill="#bfe8f8"/>
+            </svg>
+          </div>
+          <div>
+            <h3 style="font-size: 17px; font-weight: 700; color: #fff;">PelSure Legal &amp; Compliance Center</h3>
+            <p style="font-size: 12px; color: #8b9bb2;">Official documentation by Peltell Design Co.</p>
+          </div>
+        </div>
+        <button class="legal-close-btn" onclick="closeLegalModal()" aria-label="Close modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:#ffffff !important;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- Tab Buttons -->
+      <div class="legal-tabs-bar">
+        <button id="tab-btn-privacy" class="legal-tab-btn active" onclick="switchLegalTab('privacy')">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Privacy Policy</span>
+        </button>
+        <button id="tab-btn-terms" class="legal-tab-btn" onclick="switchLegalTab('terms')">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          <span>Terms of Service</span>
+        </button>
+        <button id="tab-btn-security" class="legal-tab-btn" onclick="switchLegalTab('security')">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <span>Security Architecture</span>
+        </button>
+      </div>
+
+      <!-- Content Panels -->
+      <div class="legal-modal-body">
+        <!-- Privacy Panel -->
+        <div id="panel-privacy" class="legal-panel active">
+          <h4>100% Zero-Cloud Privacy Guarantee</h4>
+          <p class="legal-update-tag">Last updated: October 2026 &bull; Compliant with UK GDPR, Singapore PDPA &amp; Global Financial Rules</p>
+          <div class="legal-callout">
+            <strong>Core Principle:</strong> PelSure is an offline-first Windows desktop client. We do not operate user accounts, central cloud databases, or telemetry pipelines. Your client records, policy files, and financial figures are never transmitted to Peltell Design Co. or any third party.
+          </div>
+          <h5>1. Physical Local SQLite Custody</h5>
+          <p>All database records created in PelSure are written directly to a local file on your Windows device (stored locally in your user profile directory). You retain complete physical possession and custody of this database. If you disconnect your PC from Wi-Fi or local networks, PelSure remains 100% fully operational.</p>
+          <h5>2. Zero Remote Telemetry &amp; Analytics</h5>
+          <p>PelSure contains zero background analytics SDKs, zero user tracking beacons, and zero advertising libraries. We do not monitor which insurers you quote, what premium values you enter, or who your policyholders are.</p>
+          <h5>3. On-Device Local AI Processing</h5>
+          <p>Policy OCR scanning and AI intel queries operate on local device hardware. Your client names, ID numbers, and coverage schedules are never submitted to public cloud AI APIs.</p>
+          <h5>4. Direct Desktop WhatsApp Protocol</h5>
+          <p>WhatsApp dispatch triggers communicate directly via the official Windows OS URI protocol (<code>whatsapp://send</code>) to your installed desktop WhatsApp application with zero intermediary proxy servers.</p>
+        </div>
+
+        <!-- Terms Panel -->
+        <div id="panel-terms" class="legal-panel">
+          <h4>Public Beta Terms of Service</h4>
+          <p class="legal-update-tag">Last updated: October 2026 &bull; Windows Public Beta Program</p>
+          <div class="legal-callout">
+            <strong>Beta Agreement:</strong> By downloading and participating in the PelSure Windows Public Beta, you receive early access to PelSure's offline broker tools, local SQLite storage engine, and on-device intelligence capabilities.
+          </div>
+          <h5>1. Public Beta License Grant</h5>
+          <p>Peltell Design Co. grants licensed independent insurance brokers and agencies a non-exclusive, royalty-free license to download, install, and evaluate PelSure on Windows 10/11 64-bit systems during the public beta evaluation phase.</p>
+          <h5>2. Broker Autonomy &amp; Data Ownership</h5>
+          <p>You retain 100% exclusive intellectual property and legal ownership of all client books, policy registers, quotes, and exported proposal PDFs. PelSure claims zero ownership or rights over your client relationships.</p>
+          <h5>3. Independent Brokerage Utility</h5>
+          <p>PelSure is an operational broker workflow tool. PelSure is not an insurance underwriter or risk-bearing carrier. Brokers remain solely responsible for validating premium quotes and maintaining compliance with their respective governing insurance authorities.</p>
+          <h5>4. Software Evaluation</h5>
+          <p>Features, enhancements, and refinements are actively developed during the public beta. Software is provided "as is" to facilitate early broker adoption and workflow optimization.</p>
+        </div>
+
+        <!-- Security Panel -->
+        <div id="panel-security" class="legal-panel">
+          <h4>Air-Gapped Security Architecture</h4>
+          <p class="legal-update-tag">Enterprise-grade offline architecture by Peltell Design Co.</p>
+          <div class="legal-callout">
+            <strong>Security Baseline:</strong> The safest data is data that never touches external servers. PelSure eliminates cloud attack vectors by running entirely on local device infrastructure.
+          </div>
+          <h5>1. Local OS File Encryption (BitLocker Ready)</h5>
+          <p>Because PelSure stores all data in standard SQLite databases on your local Windows storage drive, your database automatically inherits Windows BitLocker enterprise drive encryption and Windows Hello security protections.</p>
+          <h5>2. Zero-Knowledge Architecture</h5>
+          <p>Without central cloud servers, PelSure eliminates the risk of mass data leaks, centralized credential leaks, or third-party cloud outages. Your data stays entirely in your hands.</p>
+          <h5>3. Master 5-Lane Migration Sanitization</h5>
+          <p>Spreadsheet ingestion runs in-memory on your machine. CSV and Excel files are parsed through strict schema validation layers to ensure data hygiene before committing rows to the physical SQLite database.</p>
+          <h5>4. 1-Click Sovereign Export</h5>
+          <p>Brokers are never locked in. At any time, you can trigger a full database export to standard CSV or Excel files with zero proprietary barriers.</p>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="legal-modal-footer">
+        <span style="font-size: 12px; color: #94a3b8;">Questions? Contact: <a href="mailto:hello@peltelldesignco.com" style="color: #38bdf8; text-decoration: none;">hello@peltelldesignco.com</a></span>
+        <button class="btn-modal-gotit" onclick="closeLegalModal()">I Understand</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHOOSE ACCESS / DOWNLOAD MODAL (DIRECT DOWNLOAD VS GUIDED BETA FORM) -->
+  <div id="download-modal" class="download-modal-overlay" onclick="handleDownloadBackdropClick(event)">
+    <div class="download-modal-card">
+      <!-- Modal Header -->
+      <div class="download-modal-header">
+        <div>
+          <h3>Get PelSure for Windows</h3>
+          <p>Choose how you'd like to access the Windows Public Beta:</p>
+        </div>
+        <button class="legal-close-btn" onclick="closeDownloadModal()" aria-label="Close modal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" style="stroke:#ffffff !important;"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <!-- 2 Options: Direct Download vs Guided Beta Form -->
+      <div class="download-options-grid">
+        <!-- Option 1: Direct Download -->
+        <div class="download-opt-card">
+          <div>
+            <div class="opt-badge blue">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Instant • Zero Wait</span>
+            </div>
+            <div class="opt-icon-title">
+              <div class="opt-icon-box" style="background: rgba(56, 189, 248, 0.1); border: 1px solid rgba(56, 189, 248, 0.25); color: #38bdf8;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              </div>
+              <h4 class="opt-title">Direct Download</h4>
+            </div>
+            <p class="opt-desc">
+              Download the standalone Windows installer (.exe) directly. No questionnaire, no phone calls, and no email verification required.
+            </p>
+          </div>
+          <div>
+            <div class="opt-meta">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <span>v1.0.2 &bull; 9.2 MB &bull; Windows 10/11</span>
+            </div>
+            <a href="PelSure_Installer.exe" download="PelSure_Installer.exe" onclick="triggerDirectDownload(event)" class="btn-opt-action primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Direct Download (.exe)
+            </a>
+            <div style="margin-top: 10px; text-align: center; font-size: 11.5px; color: #94a3b8;">
+              Mirror: <a href="https://github.com/BetterCallSohal/PelSure/releases" target="_blank" style="color: #38bdf8; text-decoration: underline;">GitHub Release Mirror</a> &bull; Fast CDN
+            </div>
+          </div>
+        </div>
+
+        <!-- Option 2: Guided Beta Onboarding via Tally Form -->
+        <div class="download-opt-card highlight">
+          <div>
+            <div class="opt-badge green">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span>Recommended for Brokers</span>
+            </div>
+            <div class="opt-icon-title">
+              <div class="opt-icon-box" style="background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.25); color: #10b981;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              </div>
+              <h4 class="opt-title">Guided Beta &amp; Support</h4>
+            </div>
+            <p class="opt-desc">
+              Fill out a 60-second questionnaire on Tally to get priority migration assistance, test spreadsheets, and a direct Google Meet onboarding session.
+            </p>
+          </div>
+          <div>
+            <div class="opt-meta">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              <span>VIP Onboarding &bull; Founder Direct Access</span>
+            </div>
+            <a href="https://tally.so/r/xXeOVv" target="_blank" onclick="closeDownloadModal()" class="btn-opt-action secondary">
+              <span>Open Beta Request Form</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Download status alert for direct download -->
+      <div id="download-status-alert" class="download-status-alert">
+        Download started! If your browser shows an error before host sync completes, use the <a href="https://github.com/BetterCallSohal/PelSure/releases" target="_blank" style="color: #38bdf8; text-decoration: underline;">GitHub Release Mirror</a>.
+      </div>
+
+      <!-- Trust Reassurance -->
+      <div class="download-modal-bottom-note">
+        <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg> 100% Offline SQLite</span>
+        <span>&bull;</span>
+        <span>Zero Cloud Telemetry</span>
+        <span>&bull;</span>
+        <span>100% Free Lifetime</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ COLLAPSIBLE ACCORDION TOGGLE SCRIPT -->
+  <script>
+    function toggleFaqItem(el) {
+      el.classList.toggle('open');
+    }
+  </script>
+
+  <!-- DOWNLOAD & ONBOARDING MODAL CONTROLS -->
+  <script>
+    function openDownloadModal() {
+      const modal = document.getElementById('download-modal');
+      if (!modal) return;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const alertBox = document.getElementById('download-status-alert');
+      if (alertBox) alertBox.style.display = 'none';
+    }
+
+    function closeDownloadModal() {
+      const modal = document.getElementById('download-modal');
+      if (!modal) return;
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function handleDownloadBackdropClick(e) {
+      if (e.target && e.target.id === 'download-modal') {
+        closeDownloadModal();
+      }
+    }
+
+    function triggerDirectDownload(e) {
+      const alertBox = document.getElementById('download-status-alert');
+      if (alertBox) {
+        alertBox.style.display = 'block';
+      }
+    }
+  </script>
+
+  <!-- LEGAL & COMPLIANCE MODAL CONTROLS -->
+  <script>
+    function openLegalModal(tab) {
+      const modal = document.getElementById('legal-modal');
+      if (!modal) return;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      if (tab) {
+        switchLegalTab(tab);
+      }
+    }
+
+    function closeLegalModal() {
+      const modal = document.getElementById('legal-modal');
+      if (!modal) return;
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    function switchLegalTab(tabName) {
+      const tabs = ['privacy', 'terms', 'security'];
+      tabs.forEach(function(t) {
+        const btn = document.getElementById('tab-btn-' + t);
+        const panel = document.getElementById('panel-' + t);
+        if (btn) btn.classList.toggle('active', t === tabName);
+        if (panel) panel.classList.toggle('active', t === tabName);
+      });
+    }
+
+    function handleLegalBackdropClick(e) {
+      if (e.target && e.target.id === 'legal-modal') {
+        closeLegalModal();
+      }
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') {
+        closeLegalModal();
+        closeDownloadModal();
+      }
+    });
+  </script>
+
+  <!-- UPWARD FLOATING STARDUST PARTICLES ENGINE (COBALT AESTHETIC - ONLY ABOVE SCREEN) -->
+  <script>
+    (function() {
+      const canvas = document.getElementById('particles-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+
+      let width, height;
+      function resize() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = 580; // Strictly hero sky above laptop
+      }
+      resize();
+      window.addEventListener('resize', resize);
+
+      const count = 24;
+      const particles = [];
+
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          size: Math.random() * 1.8 + 0.6,
+          alpha: Math.random() * 0.5 + 0.15,
+          vy: -(Math.random() * 0.3 + 0.12),
+          vx: (Math.random() - 0.5) * 0.1,
+          glow: Math.random() > 0.65
+        });
+      }
+
+      function render() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (let i = 0; i < count; i++) {
+          const p = particles[i];
+          p.y += p.vy;
+          p.x += p.vx;
+
+          if (p.y < 0) {
+            p.y = height + 5;
+            p.x = Math.random() * width;
+          }
+          if (p.x < 0) p.x = width;
+          if (p.x > width) p.x = 0;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+          ctx.fillStyle = `rgba(255, 255, 255, ${p.alpha})`;
+          ctx.fill();
+
+          if (p.glow) {
+            ctx.shadowBlur = 6;
+            ctx.shadowColor = "rgba(56, 189, 248, 0.4)";
+          } else {
+            ctx.shadowBlur = 0;
+          }
+        }
+
+        requestAnimationFrame(render);
+      }
+      render();
+    })();
+  </script>
+
+</body>
+</html>

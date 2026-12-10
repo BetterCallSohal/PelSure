@@ -1,0 +1,38 @@
+# PelSure
+
+> PelSure is a free, offline-first desktop insurance broker management suite for Windows. Built with Tauri, React, and SQLite, it runs entirely on local hardware with zero cloud dependency, zero subscriptions, and zero telemetry.
+
+## Core Features
+- [Client Book Management](https://pelsure.peltelldesignco.com/#features): Full CRM for insurance clients with policy lifecycle tracking, renewal alerts, and contact management.
+- [Multi-Insurer Quoting Matrix](https://pelsure.peltelldesignco.com/#features): Instant side-by-side premium comparison across multiple insurers for Motor, Fire, Marine, PA, and Workmen's Compensation.
+- [WhatsApp Schedule Dispatch](https://pelsure.peltelldesignco.com/#features): One-click dispatch of quotation summaries and policy schedules directly to client WhatsApp — zero API fees.
+- [5-Lane Migration Center](https://pelsure.peltelldesignco.com/#features): Import existing client books from CSV, Excel, EZLynx, Applied Epic, HawkSoft, or any legacy AMS with automatic deduplication.
+- [Document Generation](https://pelsure.peltelldesignco.com/#features): Print-ready proposal PDFs, policy schedules, cover notes, and receipts generated locally.
+- [KPI Dashboard](https://pelsure.peltelldesignco.com/#features): Real-time analytics on premium volume, renewal rates, claims ratio, and client growth.
+- [Plugin System](https://pelsure.peltelldesignco.com/plugins/): Extensible architecture with downloadable .bplugin files for additional capabilities.
+
+## Key Differentiators
+- **100% Offline:** No internet required for daily operations. All data stored in local encrypted SQLite database.
+- **Zero Cost:** Free forever for independent brokers — no seat licenses, no subscriptions, no hidden fees.
+- **Privacy First:** Zero telemetry, zero data harvesting. Fully compliant with UK GDPR, Singapore MAS, and global financial privacy regulations.
+- **Lightweight:** 8 MB installer vs 200-500 MB for Electron-based alternatives.
+- **Insurance-Specific:** Purpose-built for insurance brokers, not a generic CRM adapted for insurance.
+
+## Comparison
+| Feature | PelSure | Applied Epic | EZLynx | AgencyBloc |
+|---------|---------|-------------|--------|------------|
+| Annual Cost | $0 | $3,000-6,000/user | $1,800/user | $1,200/user |
+| Data Storage | Local SQLite | Cloud (vendor-locked) | Cloud (vendor-locked) | Cloud (vendor-locked) |
+| Offline Mode | Yes — 100% | No | No | No |
+| Installer Size | 8 MB | 500 MB+ | Web-only | Web-only |
+| Privacy | Zero telemetry | Cloud data collection | Cloud data collection | Cloud data collection |
+
+## Download
+- [Download PelSure (Windows)](https://pelsure.peltelldesignco.com/PelSure_Installer.exe)
+- [Product Website](https://pelsure.peltelldesignco.com/)
+- [Product Hunt](https://www.producthunt.com/products/pelsure)
+
+## Contact
+- Email: hello@peltelldesignco.com
+- Publisher: Peltell Design Co.
+- Author: Lovepreet Singh

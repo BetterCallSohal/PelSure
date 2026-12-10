@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PelSure — Zero-Cloud, Local-First Sovereign Operating System for Independent Insurance Brokers Worldwide" />
+    <meta name="theme-color" content="#0c0f1d" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self' customprotocol: asset:; connect-src 'self' data: blob: ipc: http://ipc.localhost http://localhost:11434 http://127.0.0.1:11434 ws://localhost:1420 http://localhost:1420 https://cdn.jsdelivr.net https://tessdata.projectnaptha.com https://openrouter.ai https://generativelanguage.googleapis.com https://api.lemonsqueezy.com https://tally.so; img-src 'self' asset: http://asset.localhost blob: data: https:; worker-src 'self' blob: https://cdn.jsdelivr.net; child-src 'self' blob: https://tally.so; frame-src 'self' blob: https://tally.so; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://cdn.jsdelivr.net; script-src-elem 'self' 'unsafe-inline' blob: https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:;"
+    />
+    <title>PelSure — Broker Intelligence</title>
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('pelsure_settings') || localStorage.getItem('pelsure_settings') || '{}');
+        var fm = { small: '13px', medium: '14px', large: '16px', xlarge: '18px' };
+        document.documentElement.style.fontSize = fm[s.fontSize] || '16px';
+      } catch (e) {
+        document.documentElement.style.fontSize = '16px';
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

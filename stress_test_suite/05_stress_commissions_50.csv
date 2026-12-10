@@ -1,0 +1,51 @@
+﻿Carrier Statement Ref,Policy Number,Carrier Name,Client Name,Gross Premium,Commission Rate (%),Commission Amount,Statement Date,Due Date,Payment Status,Source System
+STMT-AGI-2026-001,AGI/FLT/2026/0101,Allianz General Insurance Company (Malaysia) Berhad,Tan Sri Ahmad bin Ismail,3495.75,15.0,524.36,04/01/2026,04/01/2026,Received,Carrier Monthly Remittance Statement
+STMT-TOK-2026-002,TOK/MOT/2026/0102,Tokio Marine Insurans (Malaysia) Berhad,Nexus Logistics Sdn Bhd,5492.0,10.0,549.2,07/02/2026,07/02/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEG-2026-003,GEG/FIR/2026/0103,Great Eastern General Insurance (Malaysia) Berhad,Datin Wong Siew Ling,7487.25,15.0,1123.09,10/03/2026,10/03/2026,Received,Carrier Monthly Remittance Statement
+STMT-ETI-2026-004,ETI/ENG/2026/0104,Etiqa General Insurance Berhad,Apex Precision Engineering Bhd,9483.0,12.5,1185.38,13/04/2026,13/04/2026,Received,Carrier Monthly Remittance Statement
+STMT-ZUR-2026-005,ZUR/MAR/2026/0105,Zurich General Insurance Malaysia Berhad,K. Rajendran a/l Krishnan,11478.75,15.0,1721.81,16/05/2026,16/05/2026,Received,Carrier Monthly Remittance Statement
+STMT-CHB-2026-006,CHB/LIA/2026/0106,Chubb Insurance Malaysia Berhad,Solaris Green Tech Sdn Bhd,13474.5,18.0,2425.41,19/06/2026,19/06/2026,Received,Carrier Monthly Remittance Statement
+STMT-AIG-2026-007,AIG/CGL/2026/0107,AIG Malaysia Insurance Berhad,Dr. Harith Iskandar bin Zulkifli,15470.25,15.0,2320.54,22/07/2026,22/07/2026,Received,Carrier Monthly Remittance Statement
+STMT-TUN-2026-008,TUN/PRO/2026/0108,Tune Protect Group Berhad,Vanguard Marine & Offshore Co,17466.0,15.0,2619.9,25/08/2026,25/08/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEN-2026-009,GEN/MED/2026/0109,Generali Insurance Malaysia Berhad,Puan Faridah binti Mansor,19461.75,10.0,1946.18,28/09/2026,28/09/2026,Received,Carrier Monthly Remittance Statement
+STMT-MSI-2026-010,MSI/CYB/2026/0110,MSIG Insurance (Malaysia) Bhd,Desmond Wong Industrial Holdings Bhd,21457.5,15.0,3218.62,03/10/2026,03/10/2026,Received,Carrier Monthly Remittance Statement
+STMT-AGI-2026-011,AGI/FLT/2026/0111,Allianz General Insurance Company (Malaysia) Berhad,Kavita Subramaniam,4753.25,15.0,712.99,06/11/2026,06/11/2026,Received,Carrier Monthly Remittance Statement
+STMT-TOK-2026-012,TOK/MOT/2026/0112,Tokio Marine Insurans (Malaysia) Berhad,Zenith Cloud Solutions Sdn Bhd,6749.5,10.0,674.95,09/12/2026,09/12/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEG-2026-013,GEG/FIR/2026/0113,Great Eastern General Insurance (Malaysia) Berhad,Lee Wei Chen,8744.75,15.0,1311.71,12/01/2026,12/01/2026,Received,Carrier Monthly Remittance Statement
+STMT-ETI-2026-014,ETI/ENG/2026/0114,Etiqa General Insurance Berhad,Chong & Partners Construction Sdn Bhd,10740.5,12.5,1342.56,15/02/2026,15/02/2026,Received,Carrier Monthly Remittance Statement
+STMT-ZUR-2026-015,ZUR/MAR/2026/0115,Zurich General Insurance Malaysia Berhad,Siti Rahmah binti Ibrahim,12736.25,15.0,1910.44,18/03/2026,18/03/2026,Received,Carrier Monthly Remittance Statement
+STMT-CHB-2026-016,CHB/LIA/2026/0116,Chubb Insurance Malaysia Berhad,Berjaya Cold Chain Logistics Sdn Bhd,14732.0,18.0,2651.76,21/04/2026,21/04/2026,Received,Carrier Monthly Remittance Statement
+STMT-AIG-2026-017,AIG/CGL/2026/0117,AIG Malaysia Insurance Berhad,Chong Kok Leong,16727.75,15.0,2509.16,24/05/2026,24/05/2026,Received,Carrier Monthly Remittance Statement
+STMT-TUN-2026-018,TUN/PRO/2026/0118,Tune Protect Group Berhad,Mega Infrastructure Concessions Bhd,18723.5,15.0,2808.53,27/06/2026,27/06/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEN-2026-019,GEN/MED/2026/0119,Generali Insurance Malaysia Berhad,Muhammad Daniel bin Azman,20719.25,10.0,2071.93,02/07/2026,02/07/2026,Received,Carrier Monthly Remittance Statement
+STMT-MSI-2026-020,MSI/CYB/2026/0120,MSIG Insurance (Malaysia) Bhd,Borneo Timber & Plywood Exports Sdn Bhd,22715.0,15.0,3407.25,05/08/2026,05/08/2026,Received,Carrier Monthly Remittance Statement
+STMT-AGI-2026-021,AGI/FLT/2026/0121,Allianz General Insurance Company (Malaysia) Berhad,Datin Melissa Fernandez,6010.75,15.0,901.61,08/09/2026,08/09/2026,Received,Carrier Monthly Remittance Statement
+STMT-TOK-2026-022,TOK/MOT/2026/0122,Tokio Marine Insurans (Malaysia) Berhad,Straits Pharmaceutical Manufacturing Sdn Bhd,8007.0,10.0,800.7,11/10/2026,11/10/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEG-2026-023,GEG/FIR/2026/0123,Great Eastern General Insurance (Malaysia) Berhad,Tan Boon Keat,10002.25,15.0,1500.34,14/11/2026,14/11/2026,Received,Carrier Monthly Remittance Statement
+STMT-ETI-2026-024,ETI/ENG/2026/0124,Etiqa General Insurance Berhad,Pinnacle Semiconductor Tech Bhd,11998.0,12.5,1499.75,17/12/2026,17/12/2026,Received,Carrier Monthly Remittance Statement
+STMT-ZUR-2026-025,ZUR/MAR/2026/0125,Zurich General Insurance Malaysia Berhad,Anand a/l Ravindran,13993.75,15.0,2099.06,20/01/2026,20/01/2026,Received,Carrier Monthly Remittance Statement
+STMT-CHB-2026-026,CHB/LIA/2026/0126,Chubb Insurance Malaysia Berhad,Golden Palm Oil Refinery Sdn Bhd,15989.5,18.0,2878.11,23/02/2026,23/02/2026,Received,Carrier Monthly Remittance Statement
+STMT-AIG-2026-027,AIG/CGL/2026/0127,AIG Malaysia Insurance Berhad,Nurul Aisyah binti Osman,17985.25,15.0,2697.79,26/03/2026,26/03/2026,Received,Carrier Monthly Remittance Statement
+STMT-TUN-2026-028,TUN/PRO/2026/0128,Tune Protect Group Berhad,Titanium Heavy Engineering Fabricators,19981.0,15.0,2997.15,01/04/2026,01/04/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEN-2026-029,GEN/MED/2026/0129,Generali Insurance Malaysia Berhad,David Teo Kok Meng,21976.75,10.0,2197.68,04/05/2026,04/05/2026,Received,Carrier Monthly Remittance Statement
+STMT-MSI-2026-030,MSI/CYB/2026/0130,MSIG Insurance (Malaysia) Bhd,Horizon Island Luxury Resorts Bhd,23972.5,15.0,3595.88,07/06/2026,07/06/2026,Received,Carrier Monthly Remittance Statement
+STMT-AGI-2026-031,AGI/FLT/2026/0131,Allianz General Insurance Company (Malaysia) Berhad,Pritam Singh a/l Joginder Singh,7268.25,15.0,1090.24,10/07/2026,10/07/2026,Received,Carrier Monthly Remittance Statement
+STMT-TOK-2026-032,TOK/MOT/2026/0132,Tokio Marine Insurans (Malaysia) Berhad,Metro Express Transit Bus Lines Sdn Bhd,9264.5,10.0,926.45,13/08/2026,13/08/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEG-2026-033,GEG/FIR/2026/0133,Great Eastern General Insurance (Malaysia) Berhad,Zainab binti Hashim,11259.75,15.0,1688.96,16/09/2026,16/09/2026,Received,Carrier Monthly Remittance Statement
+STMT-ETI-2026-034,ETI/ENG/2026/0134,Etiqa General Insurance Berhad,Kencana Aerospace Components Sdn Bhd,13255.5,12.5,1656.94,19/10/2026,19/10/2026,Received,Carrier Monthly Remittance Statement
+STMT-ZUR-2026-035,ZUR/MAR/2026/0135,Zurich General Insurance Malaysia Berhad,Lim Siew Mei,15251.25,15.0,2287.69,22/11/2026,22/11/2026,Received,Carrier Monthly Remittance Statement
+STMT-CHB-2026-036,CHB/LIA/2026/0136,Chubb Insurance Malaysia Berhad,Southern Cross Petroleum Services Sdn Bhd,17247.0,18.0,3104.46,25/12/2026,25/12/2026,Received,Carrier Monthly Remittance Statement
+STMT-AIG-2026-037,AIG/CGL/2026/0137,AIG Malaysia Insurance Berhad,Mohd Ridzuan bin Shamsuddin,19242.75,15.0,2886.41,28/01/2026,28/01/2026,Received,Carrier Monthly Remittance Statement
+STMT-TUN-2026-038,TUN/PRO/2026/0138,Tune Protect Group Berhad,United Agrochemical Solutions Bhd,21238.5,15.0,3185.78,03/02/2026,03/02/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEN-2026-039,GEN/MED/2026/0139,Generali Insurance Malaysia Berhad,Rachel Low Wai Mun,23234.25,10.0,2323.43,06/03/2026,06/03/2026,Received,Carrier Monthly Remittance Statement
+STMT-MSI-2026-040,MSI/CYB/2026/0140,MSIG Insurance (Malaysia) Bhd,Pacific Ocean Shipping Agencies Sdn Bhd,25230.0,15.0,3784.5,09/04/2026,09/04/2026,Received,Carrier Monthly Remittance Statement
+STMT-AGI-2026-041,AGI/FLT/2026/0141,Allianz General Insurance Company (Malaysia) Berhad,M. Ganesan a/l Murugesan,8525.75,15.0,1278.86,12/05/2026,12/05/2026,Received,Carrier Monthly Remittance Statement
+STMT-TOK-2026-042,TOK/MOT/2026/0142,Tokio Marine Insurans (Malaysia) Berhad,Crescent Electrical Transformers Sdn Bhd,10522.0,10.0,1052.2,15/06/2026,15/06/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEG-2026-043,GEG/FIR/2026/0143,Great Eastern General Insurance (Malaysia) Berhad,Datin Hajah Salmah binti Kassim,12517.25,15.0,1877.59,18/07/2026,18/07/2026,Received,Carrier Monthly Remittance Statement
+STMT-ETI-2026-044,ETI/ENG/2026/0144,Etiqa General Insurance Berhad,Eastern Steel Foundry & Mills Bhd,14513.0,12.5,1814.12,21/08/2026,21/08/2026,Received,Carrier Monthly Remittance Statement
+STMT-ZUR-2026-045,ZUR/MAR/2026/0145,Zurich General Insurance Malaysia Berhad,Teoh Jin Seng,16508.75,15.0,2476.31,24/09/2026,24/09/2026,Received,Carrier Monthly Remittance Statement
+STMT-CHB-2026-046,CHB/LIA/2026/0146,Chubb Insurance Malaysia Berhad,Selangor Packaging Plastics Sdn Bhd,18504.5,18.0,3330.81,27/10/2026,27/10/2026,Received,Carrier Monthly Remittance Statement
+STMT-AIG-2026-047,AIG/CGL/2026/0147,AIG Malaysia Insurance Berhad,V. Balakrishnan a/l Vasudevan,20500.25,15.0,3075.04,02/11/2026,02/11/2026,Received,Carrier Monthly Remittance Statement
+STMT-TUN-2026-048,TUN/PRO/2026/0148,Tune Protect Group Berhad,Trans-Malaya Cold Storage Depot Sdn Bhd,22496.0,15.0,3374.4,05/12/2026,05/12/2026,Received,Carrier Monthly Remittance Statement
+STMT-GEN-2026-049,GEN/MED/2026/0149,Generali Insurance Malaysia Berhad,Sharifah Nurul Huda Al-Yahya,24491.75,10.0,2449.18,08/01/2026,08/01/2026,Received,Carrier Monthly Remittance Statement
+STMT-MSI-2026-050,MSI/CYB/2026/0150,MSIG Insurance (Malaysia) Bhd,Emas Mineral Extraction Resources Bhd,26487.5,15.0,3973.12,11/02/2026,11/02/2026,Received,Carrier Monthly Remittance Statement

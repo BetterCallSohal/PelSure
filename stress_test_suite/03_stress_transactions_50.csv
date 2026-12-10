@@ -1,0 +1,51 @@
+﻿Transaction ID,Policy Number,Client Name,Transaction Type,Amount,Transaction Date,Effective Date,Due Date,Payment Method,Bank Reference,Status,Source System
+TXN-STR-0001,AGI/FLT/2026/0101,Tan Sri Ahmad bin Ismail,New Business,3495.75,04/01/2026,04/01/2026,04/01/2026,FPX Online Banking,MYB-FT-20260001,Settled,Fiduciary Bank Ledger
+TXN-STR-0002,TOK/MOT/2026/0102,Nexus Logistics Sdn Bhd,Renewal,5492.0,07/02/2026,07/02/2026,07/02/2026,Bank Wire / Transfer,MYB-FT-20260002,Settled,Fiduciary Bank Ledger
+TXN-STR-0003,GEG/FIR/2026/0103,Datin Wong Siew Ling,New Business,7487.25,10/03/2026,10/03/2026,10/03/2026,Cheque Deposit,MYB-FT-20260003,Settled,Fiduciary Bank Ledger
+TXN-STR-0004,ETI/ENG/2026/0104,Apex Precision Engineering Bhd,Endorsement,9483.0,13/04/2026,13/04/2026,13/04/2026,Direct Debit,MYB-FT-20260004,Settled,Fiduciary Bank Ledger
+TXN-STR-0005,ZUR/MAR/2026/0105,K. Rajendran a/l Krishnan,New Business,11478.75,16/05/2026,16/05/2026,16/05/2026,Credit Card,MYB-FT-20260005,Settled,Fiduciary Bank Ledger
+TXN-STR-0006,CHB/LIA/2026/0106,Solaris Green Tech Sdn Bhd,New Business,13474.5,19/06/2026,19/06/2026,19/06/2026,FPX Online Banking,MYB-FT-20260006,Settled,Fiduciary Bank Ledger
+TXN-STR-0007,AIG/CGL/2026/0107,Dr. Harith Iskandar bin Zulkifli,Renewal,15470.25,22/07/2026,22/07/2026,22/07/2026,Bank Wire / Transfer,MYB-FT-20260007,Settled,Fiduciary Bank Ledger
+TXN-STR-0008,TUN/PRO/2026/0108,Vanguard Marine & Offshore Co,New Business,17466.0,25/08/2026,25/08/2026,25/08/2026,Cheque Deposit,MYB-FT-20260008,Settled,Fiduciary Bank Ledger
+TXN-STR-0009,GEN/MED/2026/0109,Puan Faridah binti Mansor,Endorsement,19461.75,28/09/2026,28/09/2026,28/09/2026,Direct Debit,MYB-FT-20260009,Settled,Fiduciary Bank Ledger
+TXN-STR-0010,MSI/CYB/2026/0110,Desmond Wong Industrial Holdings Bhd,New Business,21457.5,03/10/2026,03/10/2026,03/10/2026,Credit Card,MYB-FT-20260010,Settled,Fiduciary Bank Ledger
+TXN-STR-0011,AGI/FLT/2026/0111,Kavita Subramaniam,New Business,4753.25,06/11/2026,06/11/2026,06/11/2026,FPX Online Banking,MYB-FT-20260011,Settled,Fiduciary Bank Ledger
+TXN-STR-0012,TOK/MOT/2026/0112,Zenith Cloud Solutions Sdn Bhd,Renewal,6749.5,09/12/2026,09/12/2026,09/12/2026,Bank Wire / Transfer,MYB-FT-20260012,Settled,Fiduciary Bank Ledger
+TXN-STR-0013,GEG/FIR/2026/0113,Lee Wei Chen,New Business,8744.75,12/01/2026,12/01/2026,12/01/2026,Cheque Deposit,MYB-FT-20260013,Settled,Fiduciary Bank Ledger
+TXN-STR-0014,ETI/ENG/2026/0114,Chong & Partners Construction Sdn Bhd,Endorsement,10740.5,15/02/2026,15/02/2026,15/02/2026,Direct Debit,MYB-FT-20260014,Settled,Fiduciary Bank Ledger
+TXN-STR-0015,ZUR/MAR/2026/0115,Siti Rahmah binti Ibrahim,New Business,12736.25,18/03/2026,18/03/2026,18/03/2026,Credit Card,MYB-FT-20260015,Settled,Fiduciary Bank Ledger
+TXN-STR-0016,CHB/LIA/2026/0116,Berjaya Cold Chain Logistics Sdn Bhd,New Business,14732.0,21/04/2026,21/04/2026,21/04/2026,FPX Online Banking,MYB-FT-20260016,Settled,Fiduciary Bank Ledger
+TXN-STR-0017,AIG/CGL/2026/0117,Chong Kok Leong,Renewal,16727.75,24/05/2026,24/05/2026,24/05/2026,Bank Wire / Transfer,MYB-FT-20260017,Settled,Fiduciary Bank Ledger
+TXN-STR-0018,TUN/PRO/2026/0118,Mega Infrastructure Concessions Bhd,New Business,18723.5,27/06/2026,27/06/2026,27/06/2026,Cheque Deposit,MYB-FT-20260018,Settled,Fiduciary Bank Ledger
+TXN-STR-0019,GEN/MED/2026/0119,Muhammad Daniel bin Azman,Endorsement,20719.25,02/07/2026,02/07/2026,02/07/2026,Direct Debit,MYB-FT-20260019,Settled,Fiduciary Bank Ledger
+TXN-STR-0020,MSI/CYB/2026/0120,Borneo Timber & Plywood Exports Sdn Bhd,New Business,22715.0,05/08/2026,05/08/2026,05/08/2026,Credit Card,MYB-FT-20260020,Settled,Fiduciary Bank Ledger
+TXN-STR-0021,AGI/FLT/2026/0121,Datin Melissa Fernandez,New Business,6010.75,08/09/2026,08/09/2026,08/09/2026,FPX Online Banking,MYB-FT-20260021,Settled,Fiduciary Bank Ledger
+TXN-STR-0022,TOK/MOT/2026/0122,Straits Pharmaceutical Manufacturing Sdn Bhd,Renewal,8007.0,11/10/2026,11/10/2026,11/10/2026,Bank Wire / Transfer,MYB-FT-20260022,Settled,Fiduciary Bank Ledger
+TXN-STR-0023,GEG/FIR/2026/0123,Tan Boon Keat,New Business,10002.25,14/11/2026,14/11/2026,14/11/2026,Cheque Deposit,MYB-FT-20260023,Settled,Fiduciary Bank Ledger
+TXN-STR-0024,ETI/ENG/2026/0124,Pinnacle Semiconductor Tech Bhd,Endorsement,11998.0,17/12/2026,17/12/2026,17/12/2026,Direct Debit,MYB-FT-20260024,Settled,Fiduciary Bank Ledger
+TXN-STR-0025,ZUR/MAR/2026/0125,Anand a/l Ravindran,New Business,13993.75,20/01/2026,20/01/2026,20/01/2026,Credit Card,MYB-FT-20260025,Settled,Fiduciary Bank Ledger
+TXN-STR-0026,CHB/LIA/2026/0126,Golden Palm Oil Refinery Sdn Bhd,New Business,15989.5,23/02/2026,23/02/2026,23/02/2026,FPX Online Banking,MYB-FT-20260026,Settled,Fiduciary Bank Ledger
+TXN-STR-0027,AIG/CGL/2026/0127,Nurul Aisyah binti Osman,Renewal,17985.25,26/03/2026,26/03/2026,26/03/2026,Bank Wire / Transfer,MYB-FT-20260027,Settled,Fiduciary Bank Ledger
+TXN-STR-0028,TUN/PRO/2026/0128,Titanium Heavy Engineering Fabricators,New Business,19981.0,01/04/2026,01/04/2026,01/04/2026,Cheque Deposit,MYB-FT-20260028,Settled,Fiduciary Bank Ledger
+TXN-STR-0029,GEN/MED/2026/0129,David Teo Kok Meng,Endorsement,21976.75,04/05/2026,04/05/2026,04/05/2026,Direct Debit,MYB-FT-20260029,Settled,Fiduciary Bank Ledger
+TXN-STR-0030,MSI/CYB/2026/0130,Horizon Island Luxury Resorts Bhd,New Business,23972.5,07/06/2026,07/06/2026,07/06/2026,Credit Card,MYB-FT-20260030,Settled,Fiduciary Bank Ledger
+TXN-STR-0031,AGI/FLT/2026/0131,Pritam Singh a/l Joginder Singh,New Business,7268.25,10/07/2026,10/07/2026,10/07/2026,FPX Online Banking,MYB-FT-20260031,Settled,Fiduciary Bank Ledger
+TXN-STR-0032,TOK/MOT/2026/0132,Metro Express Transit Bus Lines Sdn Bhd,Renewal,9264.5,13/08/2026,13/08/2026,13/08/2026,Bank Wire / Transfer,MYB-FT-20260032,Settled,Fiduciary Bank Ledger
+TXN-STR-0033,GEG/FIR/2026/0133,Zainab binti Hashim,New Business,11259.75,16/09/2026,16/09/2026,16/09/2026,Cheque Deposit,MYB-FT-20260033,Settled,Fiduciary Bank Ledger
+TXN-STR-0034,ETI/ENG/2026/0134,Kencana Aerospace Components Sdn Bhd,Endorsement,13255.5,19/10/2026,19/10/2026,19/10/2026,Direct Debit,MYB-FT-20260034,Settled,Fiduciary Bank Ledger
+TXN-STR-0035,ZUR/MAR/2026/0135,Lim Siew Mei,New Business,15251.25,22/11/2026,22/11/2026,22/11/2026,Credit Card,MYB-FT-20260035,Settled,Fiduciary Bank Ledger
+TXN-STR-0036,CHB/LIA/2026/0136,Southern Cross Petroleum Services Sdn Bhd,New Business,17247.0,25/12/2026,25/12/2026,25/12/2026,FPX Online Banking,MYB-FT-20260036,Settled,Fiduciary Bank Ledger
+TXN-STR-0037,AIG/CGL/2026/0137,Mohd Ridzuan bin Shamsuddin,Renewal,19242.75,28/01/2026,28/01/2026,28/01/2026,Bank Wire / Transfer,MYB-FT-20260037,Settled,Fiduciary Bank Ledger
+TXN-STR-0038,TUN/PRO/2026/0138,United Agrochemical Solutions Bhd,New Business,21238.5,03/02/2026,03/02/2026,03/02/2026,Cheque Deposit,MYB-FT-20260038,Settled,Fiduciary Bank Ledger
+TXN-STR-0039,GEN/MED/2026/0139,Rachel Low Wai Mun,Endorsement,23234.25,06/03/2026,06/03/2026,06/03/2026,Direct Debit,MYB-FT-20260039,Settled,Fiduciary Bank Ledger
+TXN-STR-0040,MSI/CYB/2026/0140,Pacific Ocean Shipping Agencies Sdn Bhd,New Business,25230.0,09/04/2026,09/04/2026,09/04/2026,Credit Card,MYB-FT-20260040,Settled,Fiduciary Bank Ledger
+TXN-STR-0041,AGI/FLT/2026/0141,M. Ganesan a/l Murugesan,New Business,8525.75,12/05/2026,12/05/2026,12/05/2026,FPX Online Banking,MYB-FT-20260041,Settled,Fiduciary Bank Ledger
+TXN-STR-0042,TOK/MOT/2026/0142,Crescent Electrical Transformers Sdn Bhd,Renewal,10522.0,15/06/2026,15/06/2026,15/06/2026,Bank Wire / Transfer,MYB-FT-20260042,Settled,Fiduciary Bank Ledger
+TXN-STR-0043,GEG/FIR/2026/0143,Datin Hajah Salmah binti Kassim,New Business,12517.25,18/07/2026,18/07/2026,18/07/2026,Cheque Deposit,MYB-FT-20260043,Settled,Fiduciary Bank Ledger
+TXN-STR-0044,ETI/ENG/2026/0144,Eastern Steel Foundry & Mills Bhd,Endorsement,14513.0,21/08/2026,21/08/2026,21/08/2026,Direct Debit,MYB-FT-20260044,Settled,Fiduciary Bank Ledger
+TXN-STR-0045,ZUR/MAR/2026/0145,Teoh Jin Seng,New Business,16508.75,24/09/2026,24/09/2026,24/09/2026,Credit Card,MYB-FT-20260045,Settled,Fiduciary Bank Ledger
+TXN-STR-0046,CHB/LIA/2026/0146,Selangor Packaging Plastics Sdn Bhd,New Business,18504.5,27/10/2026,27/10/2026,27/10/2026,FPX Online Banking,MYB-FT-20260046,Settled,Fiduciary Bank Ledger
+TXN-STR-0047,AIG/CGL/2026/0147,V. Balakrishnan a/l Vasudevan,Renewal,20500.25,02/11/2026,02/11/2026,02/11/2026,Bank Wire / Transfer,MYB-FT-20260047,Settled,Fiduciary Bank Ledger
+TXN-STR-0048,TUN/PRO/2026/0148,Trans-Malaya Cold Storage Depot Sdn Bhd,New Business,22496.0,05/12/2026,05/12/2026,05/12/2026,Cheque Deposit,MYB-FT-20260048,Settled,Fiduciary Bank Ledger
+TXN-STR-0049,GEN/MED/2026/0149,Sharifah Nurul Huda Al-Yahya,Endorsement,24491.75,08/01/2026,08/01/2026,08/01/2026,Direct Debit,MYB-FT-20260049,Settled,Fiduciary Bank Ledger
+TXN-STR-0050,MSI/CYB/2026/0150,Emas Mineral Extraction Resources Bhd,New Business,26487.5,11/02/2026,11/02/2026,11/02/2026,Credit Card,MYB-FT-20260050,Settled,Fiduciary Bank Ledger

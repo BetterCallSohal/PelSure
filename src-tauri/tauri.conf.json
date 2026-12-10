@@ -1,0 +1,53 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "PelSure",
+  "version": "1.0.2",
+  "identifier": "com.peltell.pelsure",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1425",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "PelSure — Broker Intelligence",
+        "width": 1280,
+        "height": 820,
+        "minWidth": 1024,
+        "minHeight": 680
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' blob: https://cdn.jsdelivr.net; worker-src 'self' blob: https://cdn.jsdelivr.net; child-src 'self' blob: https://tally.so; frame-src 'self' blob: https://tally.so; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; connect-src 'self' data: blob: http://localhost:11434 http://127.0.0.1:11434 https://pelsure.peltelldesignco.com https://*.dodopayments.com https://checkout.dodopayments.com https://cdn.jsdelivr.net https://tessdata.projectnaptha.com https://openrouter.ai https://generativelanguage.googleapis.com https://*.gov https://*.gov.uk https://*.onemap.gov.sg https://nominatim.openstreetmap.org https://api.open-meteo.com https://tally.so; media-src 'self' data: blob:;"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "nsis": {
+        "languages": ["English"],
+        "customLanguageFiles": {
+          "English": "nsis/English.nsh"
+        }
+      }
+    }
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEFFN0E1MkEwRkQ5ODM0RTcKUldUbk5KajlvRko2cm9sVUJnWVNCdHE3WHBwdTFGL3E4dmVUeUtueU1kOG11Y21XVENhTVRpTWYK",
+      "endpoints": [
+        "https://github.com/BetterCallSohal/pelsure/releases/latest/download/latest.json"
+      ]
+    }
+  }
+}

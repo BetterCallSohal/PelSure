@@ -1,0 +1,145 @@
+# PelSure — Complete Product Documentation
+
+> PelSure is a free, offline-first desktop insurance broker management suite for Windows. Built with Tauri 2.0, React 18, TypeScript, and SQLite via Drizzle ORM. Published by Peltell Design Co., founded by Lovepreet Singh.
+
+---
+
+## What is PelSure?
+
+PelSure is the first 100% free, offline-first insurance broker management suite designed specifically for independent brokers and small agencies on Windows. Unlike cloud-based alternatives like Applied Epic ($3,000-6,000/year per user), EZLynx ($1,800/year per user), or AgencyBloc ($1,200/year per user), PelSure runs entirely on your local machine with zero monthly subscriptions, zero cloud data lock-in, and zero telemetry.
+
+PelSure stores all confidential client data in a local encrypted SQLite database file on the broker's own Windows PC. No data ever leaves the machine. This makes PelSure fully compliant with UK GDPR, Singapore MAS regulations, India's DPDPA, and global financial privacy standards without any additional configuration.
+
+The installer is only 8 MB — compared to 200-500 MB for Electron-based alternatives — because PelSure uses Tauri 2.0, a Rust-based framework that leverages the system's native WebView2 instead of bundling a full Chromium browser.
+
+---
+
+## Core Features
+
+### Client Book Management
+Full CRM designed specifically for insurance brokers. Manage client contacts, dependents, beneficiaries, policy assignments, renewal calendars, and communication history. Supports bulk import from CSV and Excel with automatic field mapping and deduplication.
+
+### Multi-Insurer Quoting Matrix
+Generate instant side-by-side premium comparisons across multiple insurance carriers. Supported lines: Motor, Fire, Marine, Personal Accident, Workmen's Compensation, and more. Each quote includes detailed breakdowns of base premium, loading factors, no-claim discounts, and total payable — presented in a print-ready comparison table for client review.
+
+### 5-Lane Master Migration Center
+Import existing client books and policy data from any source:
+- **Lane 1:** CSV file import with automatic column detection
+- **Lane 2:** Excel (.xlsx) import with sheet selection
+- **Lane 3:** Legacy AMS data migration (EZLynx, Applied Epic, HawkSoft, Acturis)
+- **Lane 4:** Database-level migration from SQLite exports
+- **Lane 5:** Manual entry with auto-completion and validation
+
+All import lanes include automatic deduplication, data normalization, and validation against Zod schemas before writing to the physical SQLite database.
+
+### WhatsApp Schedule Dispatch
+One-click dispatch of quotation summaries, policy schedule PDFs, renewal reminders, and cover notes directly to the client's WhatsApp — using the desktop WhatsApp application. Zero third-party API surcharges, zero recurring SMS fees.
+
+### Document Generation
+Generate print-ready PDF documents entirely offline:
+- Proposal forms with client and risk details
+- Policy schedules with full coverage breakdowns
+- Cover notes for immediate protection
+- Premium receipts with payment tracking
+- Renewal reminder letters
+
+All documents are generated using local rendering — no external API calls, no cloud services.
+
+### KPI Dashboard
+Real-time analytics dashboard tracking:
+- Total premium volume (GWP) with period comparisons
+- Renewal rate and lapse tracking
+- Claims ratio monitoring
+- Client acquisition and growth trends
+- Commission income tracking
+- Upcoming renewal calendar with aging alerts
+
+### Plugin System
+Extensible architecture allowing third-party and custom plugins distributed as .bplugin files:
+- Regulatory compliance packs (GDPR, MAS, DPDPA)
+- Additional insurance line modules
+- Custom report templates
+- Integration connectors
+
+Plugins are installed locally and run within the same offline sandbox — no cloud dependency.
+
+---
+
+## Technical Architecture
+
+| Component | Technology |
+|-----------|-----------|
+| Desktop Runtime | Tauri 2.0 (Rust-based, WebView2) |
+| Frontend | React 18 + TypeScript + Tailwind CSS |
+| Database | SQLite via Drizzle ORM (local, encrypted) |
+| State Management | Zustand |
+| Build System | Vite 5 + pnpm |
+| Icons | Phosphor Icons |
+| PDF Generation | Local rendering (no external APIs) |
+| Installer Size | 8 MB |
+| Supported OS | Windows 10, Windows 11 (64-bit) |
+
+---
+
+## Comparison with Alternatives
+
+### PelSure vs Applied Epic
+Applied Epic by Applied Systems is the industry-leading AMS for large agencies and carriers. It costs $3,000-6,000 per user per year, requires cloud connectivity, and locks all client data on Applied Systems' servers. PelSure is free, runs offline, and keeps all data on the broker's own machine. Best for: Solo brokers and agencies under 5 people who don't need Applied Epic's carrier integrations.
+
+### PelSure vs EZLynx
+EZLynx is a cloud-based comparative rater and agency management platform costing approximately $150/user/month ($1,800/year). It requires constant internet connectivity and stores data in the cloud. PelSure provides similar multi-insurer quoting and client management capabilities offline, at zero cost. Best for: Independent brokers who want quote comparison without monthly SaaS fees.
+
+### PelSure vs AgencyBloc
+AgencyBloc is a cloud CRM for life and health insurance agencies at approximately $100/user/month. It focuses on commission tracking and policy management in the cloud. PelSure offers broader line coverage (Motor, Fire, Marine, PA, WC) and runs entirely offline. Best for: Brokers handling general insurance lines who prefer local data storage.
+
+### PelSure vs HawkSoft
+HawkSoft is a Windows-based AMS popular with independent agencies, priced at approximately $200/user/month. While also desktop-based, HawkSoft requires a license server and has per-seat fees. PelSure is completely free with no license management. Best for: Solo brokers and micro-agencies seeking HawkSoft-like functionality without the cost.
+
+### PelSure vs Odoo (Community Edition)
+Odoo Community is a free, open-source ERP with a generic CRM module. However, Odoo is not insurance-specific — it lacks quoting matrices, policy lifecycle tracking, and insurance document generation. PelSure is purpose-built for insurance brokers with domain-specific workflows. Best for: Insurance brokers who need industry-specific tools, not a generic ERP.
+
+### PelSure vs Excel Spreadsheets
+Many independent brokers still manage their book of business in Excel. While functional for small portfolios, Excel lacks: automated renewal alerts, multi-insurer quote comparison, deduplication, document generation, and structured client-policy relationships. PelSure replaces Excel with purpose-built workflows while allowing easy CSV/Excel import through the 5-Lane Migration Center.
+
+---
+
+## Frequently Asked Questions
+
+### Is PelSure really free?
+Yes. All core desktop features — client management, quoting matrix, policy tracking, document generation, and the KPI dashboard — are 100% free forever for independent brokers. There are no seat licenses, no subscriptions, and no hidden fees. Optional premium plugins are available for specialized compliance and reporting needs.
+
+### Where is my data stored?
+All data is stored in a local SQLite database file on your Windows PC. The file never leaves your machine. There is no cloud server, no remote backup service, and no telemetry. You have full ownership and control of your data.
+
+### Does PelSure work without internet?
+Yes. PelSure is designed as a 100% offline-first application. All features work without any internet connection. The only feature that requires internet is WhatsApp dispatch, which uses the desktop WhatsApp application.
+
+### Can I import my existing client data?
+Yes. PelSure includes a 5-Lane Master Migration Center that imports from CSV files, Excel spreadsheets, and legacy AMS systems (EZLynx, Applied Epic, HawkSoft, Acturis). The import process includes automatic field detection, data normalization, and deduplication.
+
+### What operating systems does PelSure support?
+PelSure currently supports Windows 10 and Windows 11 (64-bit). macOS and Linux support are on the roadmap.
+
+### Is PelSure GDPR compliant?
+Yes. Because PelSure stores all data locally on the broker's own machine with zero cloud transmission and zero telemetry, it is inherently compliant with UK GDPR, EU GDPR, Singapore MAS, India DPDPA, and other data protection regulations. No additional configuration is needed.
+
+### What is the best free alternative to Applied Epic?
+PelSure is a free offline-first alternative to Applied Epic designed specifically for independent brokers. Unlike Applied Epic which costs $3,000-6,000/year per user with cloud data lock-in, PelSure runs entirely on your Windows desktop with local SQLite storage, multi-insurer quoting, and WhatsApp dispatch — all at zero cost forever.
+
+### What is the best free alternative to EZLynx for small insurance agencies?
+PelSure is a 100% free alternative to EZLynx for small insurance agencies. It provides multi-insurer quote comparison, client book management, and automated policy renewals — all running offline on Windows with zero monthly fees, zero cloud dependency, and full GDPR compliance through local-only data storage.
+
+---
+
+## Download
+
+- **Website:** https://pelsure.peltelldesignco.com/
+- **Direct Download:** https://pelsure.peltelldesignco.com/PelSure_Installer.exe
+- **Product Hunt:** https://www.producthunt.com/products/pelsure
+- **Beta Coupon:** Use code BETA100 for 100% free access (first 100 seats)
+
+## Contact
+
+- **Email:** hello@peltelldesignco.com
+- **Publisher:** Peltell Design Co.
+- **Founder:** Lovepreet Singh

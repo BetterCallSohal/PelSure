@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PelSure AI Plugins &amp; Extensions — 100% On-Device Intelligence</title>
+  <meta name="description" content="Download official cryptographically signed .bplugin packages for PelSure. Local LLaMA 3.2, Qwen Multimodal Vision, and sub-second OCR extraction on your Windows PC.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://pelsure.peltelldesignco.com/plugins/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <link rel="apple-touch-icon" href="../site-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-deep: #050811;
+      --card-bg: rgba(11, 16, 27, 0.9);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --cyan: #38bdf8;
+      --cyan-glow: rgba(56, 189, 248, 0.15);
+      --emerald: #10b981;
+      --text-pure: #ffffff;
+      --text-muted: #94a3b8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background-color: var(--bg-deep);
+      color: var(--text-pure);
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(16, 185, 129, 0.08) 0%, transparent 40%);
+    }
+
+    header {
+      padding: 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1140px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .brand-icon {
+      width: 26px;
+      height: 28px;
+    }
+
+    .back-btn {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--border-subtle);
+      transition: all 0.2s;
+    }
+
+    .back-btn:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.05);
+      border-color: rgba(255, 255, 255, 0.15);
+    }
+
+    main {
+      max-width: 1140px;
+      margin: 40px auto 80px;
+      padding: 0 24px;
+      width: 100%;
+    }
+
+    .hero-title {
+      text-align: center;
+      font-size: clamp(32px, 4.5vw, 48px);
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .hero-sub {
+      text-align: center;
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto 50px;
+      line-height: 1.6;
+    }
+
+    .beta-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--emerald);
+      padding: 6px 14px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 24px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 28px;
+      margin-bottom: 50px;
+    }
+
+    .plugin-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 24px;
+      padding: 36px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      transition: all 0.25s ease;
+    }
+
+    .plugin-card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      transform: translateY(-4px);
+    }
+
+    .plugin-card.recommended {
+      border-color: rgba(52, 211, 153, 0.4);
+    }
+
+    .card-badge {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.06);
+      color: #94a3b8;
+      display: inline-block;
+      margin-bottom: 18px;
+    }
+
+    .card-title {
+      font-size: 22px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .card-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      line-height: 1.5;
+      margin-bottom: 24px;
+      min-height: 40px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 24px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .price-val {
+      font-size: 38px;
+      font-weight: 800;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    .price-sub {
+      font-size: 12px;
+      color: var(--emerald);
+      font-weight: 700;
+    }
+
+    .features-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 30px;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .features-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .features-list svg {
+      width: 16px;
+      height: 16px;
+      stroke: var(--emerald);
+      flex-shrink: 0;
+    }
+
+    .download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: #0ea5e9;
+      color: #fff;
+      font-weight: 700;
+      font-size: 13px;
+      padding: 13px 20px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: all 0.2s;
+      width: 100%;
+    }
+
+    .download-btn:hover {
+      background: #0284c7;
+      box-shadow: 0 0 20px rgba(14, 165, 233, 0.4);
+    }
+
+    .download-btn.secondary {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .download-btn.secondary:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .instructions-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border-subtle);
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin-top: 40px;
+    }
+
+    .inst-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 20px;
+    }
+
+    .inst-step {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-subtle);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .inst-num {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--cyan);
+      margin-bottom: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 24px;
+      color: #64748b;
+      font-size: 13px;
+      border-top: 1px solid var(--border-subtle);
+      margin-top: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="../" class="brand">
+      <div class="brand-icon">
+        <svg viewBox="0 0 28 36" fill="none">
+          <path d="M26.43,8.09H24.8c-3.07,0-5.52,0-7.31-.18h-.08a9.81,9.81,0,0,1-5.59-1.85,9.36,9.36,0,0,1-4.4,1.83V0h7A13,13,0,0,1,26.43,8.09Z" fill="#87d6f2"/>
+          <path d="M27.38,12.94A12.94,12.94,0,0,1,14.43,25.88h-.28l-6.9,7.9A4.09,4.09,0,0,1,4.14,35.2,4.13,4.13,0,0,1,0,31.07v-8a42.42,42.42,0,0,0,11.73-3.05h0a9.53,9.53,0,0,0,3.5-1.89,1.59,1.59,0,0,0,.37-.36,6,6,0,0,0,.49-.53,6.3,6.3,0,0,0,1.34-4v-4c1.77.12,4.19.19,7.37.19h2.09A12.65,12.65,0,0,1,27.38,12.94Z" fill="#38bdf8"/>
+          <path d="M10,19.33A42,42,0,0,1,0,21.73V2.51A2.51,2.51,0,0,1,2.52,0H6.06V8.33h0v4.95a6.34,6.34,0,0,0,1.63,4.35A8,8,0,0,0,10,19.33Z" fill="#bfe8f8"/>
+        </svg>
+      </div>
+      <span>PelSure</span>
+    </a>
+
+    <a href="../" class="back-btn">&larr; Back to Overview</a>
+  </header>
+
+  <main>
+    <div style="text-align: center;">
+      <div class="beta-badge">VIP Public Beta &bull; First 100 Licenses 100% Free with Code: BETA100</div>
+      <h1 class="hero-title">PelSure AI Document Intelligence Extensions</h1>
+      <p class="hero-sub">
+        Cryptographically signed <code style="color: var(--cyan);">.bplugin</code> packages with automatic background engine updating. 100% on-device execution with zero cloud telemetry. Download your matching hardware edition below.
+      </p>
+    </div>
+
+    <!-- 3 Cards Grid -->
+    <div class="cards-grid">
+      
+      <!-- Tier 1 -->
+      <div class="plugin-card">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 8px;">
+            <span class="card-badge" style="margin-bottom: 0;">4 GB RAM</span>
+            <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; background: rgba(255, 255, 255, 0.06); color: #94a3b8; padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(255, 255, 255, 0.1);">NO KEY NEEDED</span>
+          </div>
+          <h2 class="card-title">Core Lite Extractor</h2>
+          <p class="card-desc">Deterministic regex &amp; OCR rule engine for standard digital PDF, Excel, and CSV policy schedules.</p>
+
+          <div class="price-row">
+            <span class="price-val">$0</span>
+            <span class="price-sub">/ free forever</span>
+          </div>
+
+          <ul class="features-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Instant sub-250ms extraction</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Carrier Excel slips &amp; CSV books</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>No license key required</span>
+            </li>
+          </ul>
+        </div>
+
+        <a href="plugins/pelsure-ai-lite-4gb.bplugin" download class="download-btn secondary">
+          Download .bplugin (411 KB)
+        </a>
+        <div style="text-align: center; margin-top: 8px; font-size: 11.5px; color: #64748b;">
+          100% Free Forever &bull; No Key Needed
+        </div>
+      </div>
+
+      <!-- Tier 2 -->
+      <div class="plugin-card" style="border-color: rgba(56, 189, 248, 0.4);">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 8px;">
+            <span class="card-badge" style="margin-bottom: 0; background: rgba(56, 189, 248, 0.15); color: #38bdf8;">8 GB RAM</span>
+            <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; background: rgba(14, 165, 233, 0.15); color: #38bdf8; padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(14, 165, 233, 0.3);">VIP BETA</span>
+          </div>
+          <h2 class="card-title">Standard AI Suite</h2>
+          <p class="card-desc">Local LLaMA 3.2 (3B) + NuExtract JSON extractor for messy, multi-column and unstructured carrier slips.</p>
+
+          <div class="price-row">
+            <span class="price-val" style="color: var(--emerald);">$0</span>
+            <span style="text-decoration: line-through; color: #64748b; font-size: 16px;">$19.99</span>
+            <span class="price-sub">/ with code BETA100 (First 100 Seats)</span>
+          </div>
+
+          <ul class="features-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Local LLaMA 3.2 (3B) on-device AI</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Multi-column insurer tables</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Automatic plugin updates inside PelSure</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coupon Badge Standard -->
+        <div style="background: rgba(14, 165, 233, 0.12); border: 1px dashed rgba(56, 189, 248, 0.6); border-radius: 10px; padding: 10px 14px; margin-top: 18px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px;">
+          <span style="font-size: 11px; text-transform: uppercase; color: #94a3b8; font-weight: 700;">Coupon:</span>
+          <span style="font-size: 14px; color: #38bdf8; font-weight: 800; font-family: monospace; letter-spacing: 1px; background: rgba(56, 189, 248, 0.18); padding: 2px 8px; border-radius: 6px;">BETA100</span>
+          <span style="font-size: 11px; color: #7dd3fc; font-weight: 600;">(100% OFF — $0 at Checkout)</span>
+        </div>
+
+        <a href="https://checkout.dodopayments.com/buy/pdt_0NqQ48w1LYRMRulQR6RhX?quantity=1&redirect_url=https://pelsure.peltelldesignco.com%2F%23plugins&discount_code=BETA100" target="_blank" rel="noopener noreferrer" class="download-btn" style="margin-top: 14px;">
+          Claim Free Beta License ($0) &rarr;
+        </a>
+        <a href="pelsure-ai-standard-8gb.bplugin" download style="display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 8px; font-size: 11.5px; color: #94a3b8; text-decoration: none;" onmouseover="this.style.color='#38bdf8'" onmouseout="this.style.color='#94a3b8'">
+          Download .bplugin File (1.8 MB) &darr;
+        </a>
+      </div>
+
+      <!-- Tier 3 -->
+      <div class="plugin-card recommended">
+        <div>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; gap: 8px;">
+            <span class="card-badge" style="margin-bottom: 0; background: rgba(16, 185, 129, 0.15); color: var(--emerald);">16 GB+ RAM</span>
+            <span style="font-size: 10px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; background: rgba(16, 185, 129, 0.15); color: #34d399; padding: 4px 10px; border-radius: 100px; border: 1px solid rgba(16, 185, 129, 0.3);">RECOMMENDED</span>
+          </div>
+          <h2 class="card-title">Pro Vision Suite</h2>
+          <p class="card-desc">Full Qwen2.5-VL Multimodal Vision AI for smartphone camera photos, crushed faxes, and handwriting.</p>
+
+          <div class="price-row">
+            <span class="price-val" style="color: var(--emerald);">$0</span>
+            <span style="text-decoration: line-through; color: #64748b; font-size: 16px;">$19.99</span>
+            <span class="price-sub">/ with code BETA100 (First 100 Seats)</span>
+          </div>
+
+          <ul class="features-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Qwen2.5-VL Multimodal Vision AI</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Camera phone photos of paper slips</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Automatic plugin updates inside PelSure</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Coupon Badge Pro Vision -->
+        <div style="background: rgba(16, 185, 129, 0.12); border: 1px dashed rgba(52, 211, 153, 0.6); border-radius: 10px; padding: 10px 14px; margin-top: 18px; text-align: center; display: flex; align-items: center; justify-content: center; gap: 8px;">
+          <span style="font-size: 11px; text-transform: uppercase; color: #94a3b8; font-weight: 700;">Coupon:</span>
+          <span style="font-size: 14px; color: #34d399; font-weight: 800; font-family: monospace; letter-spacing: 1px; background: rgba(52, 211, 153, 0.18); padding: 2px 8px; border-radius: 6px;">BETA100</span>
+          <span style="font-size: 11px; color: #6ee7b7; font-weight: 600;">(100% OFF — $0 at Checkout)</span>
+        </div>
+
+        <a href="https://checkout.dodopayments.com/buy/pdt_0NqQ8WPjCc3SGAEEjFiaC?quantity=1&redirect_url=https://pelsure.peltelldesignco.com%2F%23plugins&discount_code=BETA100" target="_blank" rel="noopener noreferrer" class="download-btn" style="margin-top: 14px; background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+          Claim Free Beta License ($0) &rarr;
+        </a>
+        <a href="pelsure-ai-pro-vision.bplugin" download style="display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 8px; font-size: 11.5px; color: #94a3b8; text-decoration: none;" onmouseover="this.style.color='#34d399'" onmouseout="this.style.color='#94a3b8'">
+          Download .bplugin File (1.8 MB) &darr;
+        </a>
+      </div>
+
+    </div>
+
+    <!-- 3 Steps Instructions -->
+    <div class="instructions-box">
+      <h3 style="font-size: 20px; font-weight: 700; text-align: center; margin-bottom: 8px;">
+        How to Load Your Plugin into PelSure (3 Simple Steps)
+      </h3>
+      <p style="text-align: center; color: var(--text-muted); font-size: 13.5px; margin-bottom: 24px;">
+        Takes less than 15 seconds to mount your engine into protected memory.
+      </p>
+
+      <div class="inst-grid">
+        <div class="inst-step">
+          <div class="inst-num">01</div>
+          <div style="font-weight: 700; margin-bottom: 4px;">Download .bplugin File</div>
+          <div style="font-size: 12.5px; color: var(--text-muted); line-height: 1.5;">Click the download button above for your matching hardware edition.</div>
+        </div>
+        <div class="inst-step">
+          <div class="inst-num">02</div>
+          <div style="font-weight: 700; margin-bottom: 4px;">Open Agency Studio</div>
+          <div style="font-size: 12.5px; color: var(--text-muted); line-height: 1.5;">Inside PelSure, go to <strong>Agency Studio &rarr; Plugins &amp; AI</strong>.</div>
+        </div>
+        <div class="inst-step">
+          <div class="inst-num">03</div>
+          <div style="font-weight: 700; margin-bottom: 4px;">Click Load .bplugin</div>
+          <div style="font-size: 12.5px; color: var(--text-muted); line-height: 1.5;">Click <strong>Load .bplugin File</strong> to mount your engine into protected memory!</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 PelSure by Peltell Design Co. &bull; Free Open-Source Insurance Broker Operating System
+  </footer>
+
+</body>
+</html>
